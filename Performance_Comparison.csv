@@ -1,0 +1,5 @@
+Metric,Static Framework,CQTS Framework,Improvement (%)
+Latency (ms),12.5,10.52,15.86
+Energy (J),6.2,5.11,17.65
+CPU Utilization (%),56.0,44.86,19.88
+Security Effectiveness (%),94.0,96.29,2.43

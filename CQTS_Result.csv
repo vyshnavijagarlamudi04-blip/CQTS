@@ -1,0 +1,501 @@
+DeviceID,DeviceType,Application,DeviceReputation,Behaviour,HistoricalInteraction,SoftwareIntegrity,Reliability,ApplicationSensitivity,ThreatProbability,VulnerabilityLevel,NetworkThreatLevel,QuantumAttackRisk,TrustScore,TrustLevel,RiskScore,RiskLevel,ContextScore,SecurityMechanism,Latency(ms),Energy(J),CPU(%),SecuritySuccess(%)
+D001,Smartphone,Video Streaming,0.61,0.71,0.69,0.78,0.79,0.42,0.22,0.28,0.21,0.25,0.707,Medium,0.287,Low,0.71,Standard PQC,9.59,4.57,40.17,96.09
+D002,Drone,Smart Factory,0.8,0.78,0.9,0.89,0.88,0.82,0.65,0.35,0.6,0.62,0.846,Medium,0.619,Medium,0.613,Standard PQC,10.71,5.24,46.14,96.06
+D003,Industrial IoT,Navigation,0.73,0.89,0.77,0.72,0.77,0.66,0.5,0.5,0.48,0.53,0.774,Medium,0.543,Medium,0.615,Standard PQC,10.51,5.09,44.77,95.79
+D004,Smartphone,Surveillance,0.84,0.87,0.86,0.92,0.89,0.83,0.46,0.42,0.49,0.52,0.874,High,0.561,Medium,0.656,Standard PQC,10.43,5.12,45.1,96.43
+D005,Smartphone,Banking,0.93,0.87,0.96,0.96,0.92,0.97,0.73,0.52,0.47,0.76,0.928,High,0.715,High,0.606,Hybrid PQC + QKD + MFA,15.72,7.79,64.3,98.21
+D006,Medical Sensor,Smart Factory,0.84,0.83,0.84,0.95,0.94,0.74,0.53,0.54,0.41,0.66,0.875,High,0.592,Medium,0.642,Standard PQC,10.56,5.18,45.66,96.35
+D007,Vehicle,Navigation,0.75,0.74,0.89,0.88,0.8,0.61,0.45,0.53,0.41,0.47,0.81,Medium,0.504,Medium,0.653,Standard PQC,10.3,5.01,44.07,96.16
+D008,Medical Sensor,Banking,0.94,0.84,0.93,0.99,0.92,0.92,0.8,0.48,0.47,0.61,0.925,High,0.678,Medium,0.624,Standard PQC,10.82,5.36,47.2,96.44
+D009,Smart Watch,Healthcare,0.94,0.92,0.9,0.91,0.94,1.0,0.58,0.54,0.62,0.55,0.922,High,0.677,Medium,0.622,Standard PQC,10.82,5.35,47.19,96.42
+D010,Smartphone,Video Streaming,0.77,0.76,0.7,0.76,0.67,0.31,0.31,0.39,0.38,0.27,0.737,Medium,0.328,Low,0.704,Standard PQC,9.71,4.66,40.9,96.18
+D011,Smart Watch,Smart Factory,0.88,0.77,0.89,0.93,0.92,0.74,0.54,0.39,0.64,0.68,0.876,High,0.603,Medium,0.637,Standard PQC,10.6,5.21,45.85,96.32
+D012,Drone,Healthcare,0.91,0.8,0.97,0.99,0.98,0.9,0.46,0.52,0.64,0.57,0.927,High,0.631,Medium,0.648,Standard PQC,10.63,5.26,46.36,96.6
+D013,Smartphone,Surveillance,0.92,0.81,0.77,0.88,0.94,0.69,0.61,0.53,0.69,0.73,0.863,High,0.65,Medium,0.606,Standard PQC,10.81,5.3,46.7,96.09
+D014,Medical Sensor,Video Streaming,0.65,0.71,0.85,0.76,0.74,0.33,0.23,0.24,0.27,0.35,0.738,Medium,0.287,Low,0.726,Lightweight PQC,6.12,2.43,24.3,94.76
+D015,Drone,Banking,0.92,0.81,0.93,0.96,0.97,0.99,0.57,0.41,0.62,0.65,0.916,High,0.666,Medium,0.625,Standard PQC,10.79,5.33,46.99,96.41
+D016,Medical Sensor,Banking,0.97,0.89,0.91,0.99,0.96,0.92,0.57,0.46,0.56,0.72,0.944,High,0.664,Medium,0.64,Standard PQC,10.74,5.33,46.95,96.62
+D017,Smartphone,Video Streaming,0.77,0.85,0.67,0.7,0.72,0.42,0.26,0.24,0.29,0.31,0.744,Medium,0.31,Low,0.717,Standard PQC,9.62,4.62,40.58,96.28
+D018,Vehicle,Navigation,0.75,0.88,0.79,0.87,0.84,0.46,0.6,0.51,0.54,0.63,0.822,Medium,0.544,Medium,0.639,Standard PQC,10.44,5.09,44.79,96.12
+D019,Smart Watch,Banking,0.93,0.87,0.96,1.0,0.9,0.9,0.65,0.58,0.65,0.67,0.934,High,0.702,High,0.616,Hybrid PQC + QKD + MFA,15.64,7.75,64.04,98.27
+D020,Medical Sensor,Video Streaming,0.85,0.76,0.79,0.64,0.71,0.44,0.34,0.31,0.35,0.21,0.757,Medium,0.334,Low,0.712,Standard PQC,9.7,4.67,41.01,96.3
+D021,Vehicle,Smart Factory,0.88,0.89,0.82,0.95,0.86,0.74,0.6,0.52,0.46,0.48,0.881,High,0.574,Medium,0.654,Standard PQC,10.47,5.15,45.33,96.45
+D022,Smart Watch,Smart Factory,0.89,0.76,0.81,0.91,0.92,0.76,0.52,0.52,0.48,0.52,0.857,High,0.574,Medium,0.642,Standard PQC,10.51,5.15,45.33,96.28
+D023,Medical Sensor,Banking,0.95,0.87,0.97,1.0,0.88,0.96,0.69,0.37,0.58,0.73,0.937,High,0.685,Medium,0.626,Standard PQC,10.83,5.37,47.33,96.5
+D024,Industrial IoT,Banking,0.97,0.93,0.9,0.96,0.96,0.97,0.7,0.6,0.61,0.6,0.944,High,0.714,High,0.615,Hybrid PQC + QKD + MFA,15.68,7.79,64.28,98.29
+D025,Industrial IoT,Smart Factory,0.94,0.77,0.93,0.84,0.97,0.85,0.49,0.42,0.45,0.54,0.889,High,0.57,Medium,0.66,Standard PQC,10.45,5.14,45.26,96.51
+D026,Medical Sensor,Video Streaming,0.81,0.75,0.7,0.83,0.66,0.36,0.41,0.21,0.27,0.23,0.758,Medium,0.3,Low,0.729,Lightweight PQC,6.14,2.45,24.5,94.86
+D027,Smart Watch,Navigation,0.85,0.81,0.79,0.7,0.76,0.67,0.58,0.44,0.51,0.55,0.787,Medium,0.558,Medium,0.614,Standard PQC,10.55,5.12,45.04,95.83
+D028,Vehicle,Banking,0.91,0.85,0.97,0.99,0.97,0.99,0.6,0.41,0.48,0.8,0.935,High,0.682,Medium,0.626,Standard PQC,10.83,5.36,47.28,96.5
+D029,Drone,Surveillance,0.88,0.89,0.79,0.78,0.92,0.69,0.57,0.4,0.68,0.7,0.85,High,0.608,Medium,0.621,Standard PQC,10.66,5.22,45.94,96.13
+D030,Medical Sensor,Surveillance,0.9,0.86,0.8,0.91,0.82,0.87,0.71,0.42,0.64,0.62,0.862,High,0.664,Medium,0.599,Standard PQC,10.86,5.33,46.95,96.04
+D031,Smart Watch,Navigation,0.74,0.83,0.78,0.76,0.76,0.64,0.44,0.43,0.47,0.61,0.773,Medium,0.526,Medium,0.624,Standard PQC,10.44,5.05,44.47,95.83
+D032,Smartphone,Navigation,0.72,0.89,0.74,0.89,0.8,0.48,0.46,0.48,0.38,0.55,0.804,Medium,0.475,Medium,0.665,Standard PQC,10.19,4.95,43.55,96.2
+D033,Smartphone,Smart Factory,0.86,0.85,0.84,0.91,0.85,0.89,0.58,0.53,0.59,0.62,0.862,High,0.657,Medium,0.602,Standard PQC,10.84,5.31,46.83,96.06
+D034,Vehicle,Navigation,0.71,0.83,0.77,0.76,0.89,0.63,0.43,0.38,0.4,0.5,0.783,Medium,0.48,Medium,0.652,Standard PQC,10.25,4.96,43.64,96.04
+D035,Drone,Navigation,0.73,0.78,0.89,0.84,0.9,0.6,0.43,0.44,0.3,0.47,0.82,Medium,0.463,Medium,0.678,Standard PQC,10.12,4.93,43.33,96.35
+D036,Drone,Surveillance,0.85,0.76,0.83,0.89,0.88,0.85,0.74,0.57,0.6,0.57,0.841,Medium,0.678,Medium,0.581,Standard PQC,10.95,5.36,47.2,95.85
+D037,Medical Sensor,Video Streaming,0.75,0.67,0.84,0.66,0.71,0.4,0.24,0.21,0.4,0.35,0.728,Medium,0.32,Low,0.704,Standard PQC,9.69,4.64,40.76,96.14
+D038,Vehicle,Healthcare,0.92,0.89,0.88,0.97,0.95,0.89,0.61,0.3,0.59,0.7,0.92,High,0.633,Medium,0.644,Standard PQC,10.65,5.27,46.39,96.54
+D039,Vehicle,Healthcare,0.9,0.92,0.94,0.95,0.96,0.99,0.48,0.33,0.52,0.66,0.931,High,0.62,Medium,0.656,Standard PQC,10.58,5.24,46.16,96.66
+D040,Drone,Smart Factory,0.85,0.88,0.87,0.93,0.97,0.79,0.68,0.46,0.44,0.67,0.894,High,0.626,Medium,0.634,Standard PQC,10.66,5.25,46.27,96.38
+D041,Industrial IoT,Surveillance,0.88,0.87,0.8,0.91,0.87,0.71,0.58,0.56,0.47,0.58,0.866,High,0.592,Medium,0.637,Standard PQC,10.57,5.18,45.66,96.29
+D042,Smartphone,Smart Factory,0.82,0.79,0.9,0.91,0.86,0.78,0.59,0.45,0.45,0.56,0.854,High,0.582,Medium,0.636,Standard PQC,10.55,5.16,45.48,96.23
+D043,Medical Sensor,Smart Factory,0.8,0.9,0.89,0.88,0.97,0.76,0.55,0.57,0.61,0.58,0.88,High,0.622,Medium,0.629,Standard PQC,10.67,5.24,46.2,96.29
+D044,Drone,Video Streaming,0.8,0.83,0.75,0.67,0.75,0.3,0.37,0.36,0.34,0.41,0.762,Medium,0.354,Low,0.704,Standard PQC,9.77,4.71,41.37,96.27
+D045,Drone,Banking,0.94,0.94,0.93,0.98,0.89,0.94,0.77,0.4,0.52,0.68,0.938,High,0.683,Medium,0.628,Standard PQC,10.82,5.37,47.29,96.52
+D046,Industrial IoT,Surveillance,0.81,0.88,0.8,0.94,0.86,0.86,0.59,0.57,0.42,0.74,0.856,High,0.658,Medium,0.599,Standard PQC,10.85,5.32,46.84,96.02
+D047,Medical Sensor,Banking,0.91,0.94,0.86,0.95,0.9,0.98,0.71,0.41,0.57,0.63,0.913,High,0.68,Medium,0.616,Standard PQC,10.85,5.36,47.24,96.35
+D048,Vehicle,Banking,0.96,0.92,0.87,0.98,0.95,0.91,0.75,0.59,0.48,0.61,0.936,High,0.69,Medium,0.623,Standard PQC,10.86,5.38,47.42,96.48
+D049,Drone,Navigation,0.84,0.89,0.78,0.84,0.76,0.62,0.51,0.33,0.49,0.61,0.826,Medium,0.518,Medium,0.654,Standard PQC,10.33,5.04,44.32,96.23
+D050,Smartphone,Smart Factory,0.92,0.85,0.81,0.89,0.94,0.71,0.61,0.35,0.51,0.57,0.881,High,0.56,Medium,0.66,Standard PQC,10.42,5.12,45.08,96.49
+D051,Industrial IoT,Surveillance,0.86,0.87,0.87,0.84,0.91,0.89,0.53,0.59,0.56,0.62,0.868,High,0.654,Medium,0.607,Standard PQC,10.81,5.31,46.77,96.11
+D052,Medical Sensor,Surveillance,0.85,0.76,0.79,0.94,0.84,0.76,0.68,0.52,0.6,0.58,0.837,Medium,0.636,Medium,0.6,Standard PQC,10.79,5.27,46.45,95.95
+D053,Industrial IoT,Surveillance,0.78,0.74,0.89,0.82,0.93,0.83,0.53,0.35,0.68,0.52,0.824,Medium,0.59,Medium,0.617,Standard PQC,10.62,5.18,45.62,96.0
+D054,Vehicle,Video Streaming,0.72,0.8,0.79,0.76,0.75,0.4,0.22,0.24,0.34,0.28,0.763,Medium,0.299,Low,0.732,Lightweight PQC,6.13,2.45,24.48,94.91
+D055,Industrial IoT,Smart Factory,0.87,0.84,0.86,0.92,0.89,0.84,0.52,0.41,0.43,0.5,0.875,High,0.56,Medium,0.658,Standard PQC,10.43,5.12,45.08,96.44
+D056,Medical Sensor,Healthcare,0.93,0.91,0.87,0.92,0.95,0.96,0.69,0.43,0.47,0.57,0.915,High,0.648,Medium,0.634,Standard PQC,10.72,5.3,46.66,96.46
+D057,Industrial IoT,Banking,0.92,0.83,0.85,0.98,0.91,1.0,0.69,0.52,0.48,0.82,0.899,High,0.728,High,0.586,Hybrid PQC + QKD + MFA,15.84,7.82,64.56,98.04
+D058,Smartphone,Surveillance,0.9,0.81,0.83,0.84,0.83,0.66,0.73,0.49,0.65,0.6,0.846,Medium,0.626,Medium,0.61,Standard PQC,10.73,5.25,46.27,96.04
+D059,Drone,Healthcare,0.94,0.81,0.87,0.96,0.93,1.0,0.48,0.49,0.55,0.71,0.903,High,0.668,Medium,0.617,Standard PQC,10.82,5.34,47.02,96.32
+D060,Drone,Banking,0.93,0.94,0.89,0.98,0.92,0.96,0.57,0.59,0.47,0.79,0.932,High,0.7,High,0.616,Hybrid PQC + QKD + MFA,15.64,7.75,64.0,98.26
+D061,Smart Watch,Video Streaming,0.67,0.67,0.7,0.74,0.68,0.3,0.37,0.29,0.21,0.27,0.692,Low,0.292,Low,0.7,Standard PQC,9.63,4.58,40.26,95.97
+D062,Medical Sensor,Navigation,0.87,0.71,0.75,0.75,0.88,0.6,0.55,0.35,0.33,0.46,0.792,Medium,0.472,Medium,0.66,Standard PQC,10.2,4.94,43.5,96.13
+D063,Industrial IoT,Banking,0.97,0.81,0.87,0.97,0.95,0.96,0.62,0.38,0.62,0.77,0.915,High,0.687,Medium,0.614,Standard PQC,10.88,5.37,47.37,96.34
+D064,Drone,Navigation,0.81,0.79,0.82,0.88,0.87,0.6,0.36,0.36,0.47,0.62,0.831,Medium,0.488,Medium,0.672,Standard PQC,10.21,4.98,43.78,96.35
+D065,Smartphone,Smart Factory,0.95,0.86,0.84,0.81,0.95,0.79,0.61,0.58,0.45,0.6,0.882,High,0.623,Medium,0.63,Standard PQC,10.67,5.25,46.21,96.31
+D066,Vehicle,Video Streaming,0.84,0.74,0.73,0.68,0.67,0.24,0.3,0.3,0.33,0.3,0.74,Medium,0.29,Low,0.725,Lightweight PQC,6.13,2.44,24.35,94.76
+D067,Smartphone,Smart Factory,0.87,0.8,0.85,0.96,0.9,0.8,0.7,0.51,0.54,0.55,0.874,High,0.633,Medium,0.62,Standard PQC,10.72,5.27,46.39,96.22
+D068,Drone,Banking,0.93,0.91,0.93,0.99,0.9,0.95,0.78,0.46,0.62,0.63,0.934,High,0.704,High,0.615,Hybrid PQC + QKD + MFA,15.65,7.76,64.08,98.26
+D069,Drone,Video Streaming,0.8,0.79,0.71,0.6,0.73,0.26,0.41,0.22,0.39,0.36,0.73,Medium,0.322,Low,0.704,Standard PQC,9.69,4.64,40.8,96.14
+D070,Vehicle,Banking,0.97,0.84,0.94,0.97,0.93,0.95,0.66,0.39,0.5,0.75,0.932,High,0.672,Medium,0.63,Standard PQC,10.79,5.34,47.1,96.51
+D071,Smart Watch,Video Streaming,0.82,0.71,0.81,0.7,0.84,0.33,0.41,0.26,0.26,0.35,0.775,Medium,0.326,Low,0.724,Lightweight PQC,6.2,2.49,24.89,94.9
+D072,Vehicle,Video Streaming,0.82,0.74,0.75,0.68,0.8,0.29,0.43,0.37,0.4,0.26,0.759,Medium,0.344,Low,0.708,Standard PQC,9.74,4.69,41.19,96.28
+D073,Smart Watch,Surveillance,0.9,0.78,0.8,0.84,0.94,0.75,0.75,0.59,0.6,0.54,0.85,High,0.654,Medium,0.598,Standard PQC,10.84,5.31,46.77,95.99
+D074,Smart Watch,Healthcare,0.93,0.89,0.96,0.99,0.94,0.93,0.56,0.48,0.5,0.68,0.942,High,0.652,Medium,0.645,Standard PQC,10.7,5.3,46.74,96.64
+D075,Smartphone,Banking,0.94,0.95,0.89,0.98,0.94,0.99,0.76,0.56,0.55,0.68,0.94,High,0.73,High,0.605,Hybrid PQC + QKD + MFA,15.77,7.83,64.6,98.24
+D076,Vehicle,Video Streaming,0.82,0.66,0.66,0.76,0.83,0.45,0.39,0.29,0.22,0.36,0.745,Medium,0.354,Low,0.696,Standard PQC,9.8,4.71,41.37,96.15
+D077,Vehicle,Healthcare,0.89,0.84,0.85,0.93,0.91,0.9,0.56,0.36,0.5,0.69,0.883,High,0.622,Medium,0.631,Standard PQC,10.66,5.24,46.2,96.31
+D078,Smart Watch,Banking,0.91,0.89,0.9,0.98,0.93,0.96,0.61,0.51,0.56,0.77,0.921,High,0.702,High,0.61,Hybrid PQC + QKD + MFA,15.67,7.75,64.04,98.2
+D079,Industrial IoT,Surveillance,0.87,0.73,0.83,0.82,0.89,0.81,0.58,0.43,0.65,0.55,0.827,Medium,0.612,Medium,0.607,Standard PQC,10.71,5.22,46.02,95.95
+D080,Vehicle,Surveillance,0.77,0.78,0.81,0.81,0.9,0.66,0.7,0.47,0.4,0.72,0.808,Medium,0.603,Medium,0.602,Standard PQC,10.7,5.21,45.85,95.85
+D081,Smartphone,Video Streaming,0.83,0.8,0.82,0.83,0.81,0.26,0.4,0.24,0.24,0.26,0.819,Medium,0.281,Low,0.769,Lightweight PQC,6.02,2.42,24.21,95.43
+D082,Medical Sensor,Video Streaming,0.77,0.68,0.67,0.76,0.66,0.4,0.21,0.27,0.23,0.43,0.714,Medium,0.316,Low,0.699,Standard PQC,9.69,4.63,40.69,96.05
+D083,Medical Sensor,Navigation,0.78,0.74,0.86,0.88,0.81,0.58,0.42,0.34,0.53,0.64,0.812,Medium,0.504,Medium,0.654,Standard PQC,10.3,5.01,44.07,96.17
+D084,Medical Sensor,Navigation,0.87,0.86,0.79,0.72,0.88,0.51,0.52,0.47,0.4,0.61,0.824,Medium,0.508,Medium,0.658,Standard PQC,10.3,5.02,44.14,96.24
+D085,Industrial IoT,Smart Factory,0.81,0.82,0.84,0.82,0.9,0.85,0.52,0.45,0.56,0.54,0.834,Medium,0.598,Medium,0.618,Standard PQC,10.64,5.2,45.76,96.04
+D086,Smart Watch,Video Streaming,0.72,0.77,0.84,0.68,0.77,0.36,0.36,0.29,0.34,0.36,0.754,Medium,0.343,Low,0.706,Standard PQC,9.74,4.69,41.17,96.25
+D087,Smart Watch,Healthcare,0.88,0.81,0.98,0.91,0.92,0.93,0.55,0.39,0.64,0.69,0.898,High,0.655,Medium,0.621,Standard PQC,10.77,5.31,46.79,96.32
+D088,Vehicle,Smart Factory,0.89,0.87,0.93,0.9,0.96,0.82,0.68,0.42,0.57,0.5,0.907,High,0.61,Medium,0.649,Standard PQC,10.58,5.22,45.98,96.52
+D089,Smart Watch,Surveillance,0.9,0.72,0.87,0.86,0.95,0.74,0.57,0.41,0.44,0.71,0.858,High,0.589,Medium,0.635,Standard PQC,10.57,5.18,45.6,96.24
+D090,Smartphone,Surveillance,0.86,0.83,0.85,0.75,0.92,0.71,0.49,0.52,0.42,0.69,0.839,Medium,0.58,Medium,0.63,Standard PQC,10.56,5.16,45.44,96.13
+D091,Drone,Banking,0.92,0.93,0.89,0.96,0.97,0.9,0.76,0.39,0.48,0.66,0.932,High,0.659,Medium,0.637,Standard PQC,10.74,5.32,46.86,96.55
+D092,Smartphone,Banking,0.95,0.8,0.85,0.99,0.9,0.93,0.59,0.36,0.64,0.73,0.901,High,0.665,Medium,0.618,Standard PQC,10.81,5.33,46.97,96.31
+D093,Smartphone,Video Streaming,0.72,0.81,0.75,0.63,0.75,0.44,0.21,0.36,0.37,0.33,0.731,Medium,0.346,Low,0.692,Standard PQC,9.79,4.69,41.23,96.08
+D094,Medical Sensor,Surveillance,0.91,0.71,0.83,0.83,0.9,0.77,0.72,0.37,0.42,0.65,0.836,Medium,0.604,Medium,0.616,Standard PQC,10.66,5.21,45.87,96.04
+D095,Smart Watch,Healthcare,0.9,0.89,0.92,0.93,1.0,0.93,0.56,0.45,0.42,0.69,0.923,High,0.636,Medium,0.644,Standard PQC,10.66,5.27,46.45,96.55
+D096,Medical Sensor,Video Streaming,0.82,0.76,0.82,0.71,0.83,0.3,0.41,0.28,0.35,0.28,0.788,Medium,0.322,Low,0.733,Lightweight PQC,6.18,2.48,24.83,95.02
+D097,Medical Sensor,Navigation,0.75,0.89,0.84,0.79,0.77,0.47,0.46,0.49,0.39,0.43,0.807,Medium,0.452,Medium,0.678,Standard PQC,10.1,4.9,43.14,96.29
+D098,Drone,Healthcare,0.97,0.88,0.94,0.94,0.99,0.99,0.56,0.53,0.41,0.61,0.943,High,0.649,Medium,0.647,Standard PQC,10.68,5.3,46.68,96.65
+D099,Industrial IoT,Navigation,0.72,0.8,0.73,0.8,0.89,0.54,0.49,0.33,0.37,0.46,0.78,Medium,0.447,Low,0.666,Standard PQC,10.12,4.89,43.05,96.12
+D100,Drone,Surveillance,0.92,0.86,0.85,0.88,0.8,0.88,0.7,0.43,0.45,0.68,0.868,High,0.65,Medium,0.609,Standard PQC,10.8,5.3,46.7,96.13
+D101,Industrial IoT,Navigation,0.77,0.74,0.73,0.83,0.76,0.64,0.59,0.32,0.43,0.49,0.767,Medium,0.505,Medium,0.631,Standard PQC,10.37,5.01,44.09,95.85
+D102,Industrial IoT,Surveillance,0.78,0.76,0.81,0.94,0.89,0.87,0.5,0.58,0.41,0.52,0.83,Medium,0.599,Medium,0.615,Standard PQC,10.65,5.2,45.78,96.01
+D103,Medical Sensor,Surveillance,0.82,0.82,0.82,0.79,0.88,0.74,0.48,0.55,0.58,0.63,0.823,Medium,0.604,Medium,0.609,Standard PQC,10.68,5.21,45.87,95.95
+D104,Smartphone,Navigation,0.74,0.9,0.71,0.74,0.91,0.64,0.54,0.37,0.33,0.52,0.792,Medium,0.496,Medium,0.648,Standard PQC,10.3,4.99,43.93,96.06
+D105,Smart Watch,Surveillance,0.77,0.81,0.79,0.86,0.9,0.74,0.57,0.57,0.53,0.61,0.82,Medium,0.614,Medium,0.603,Standard PQC,10.73,5.23,46.05,95.9
+D106,Industrial IoT,Healthcare,0.93,0.89,0.94,0.94,0.91,0.85,0.53,0.5,0.55,0.72,0.923,High,0.645,Medium,0.639,Standard PQC,10.7,5.29,46.61,96.53
+D107,Smartphone,Navigation,0.79,0.72,0.79,0.78,0.76,0.67,0.54,0.36,0.49,0.42,0.77,Medium,0.505,Medium,0.633,Standard PQC,10.37,5.01,44.09,95.88
+D108,Smartphone,Video Streaming,0.73,0.69,0.81,0.69,0.84,0.36,0.24,0.22,0.25,0.24,0.746,Medium,0.268,Low,0.739,Lightweight PQC,6.06,2.4,24.02,94.9
+D109,Medical Sensor,Banking,0.91,0.94,0.93,0.97,0.94,0.96,0.72,0.57,0.61,0.85,0.937,High,0.76,High,0.588,Hybrid PQC + QKD + MFA,15.93,7.9,65.2,98.17
+D110,Medical Sensor,Navigation,0.76,0.79,0.79,0.83,0.89,0.6,0.44,0.32,0.42,0.41,0.806,Medium,0.447,Low,0.68,Standard PQC,10.08,4.89,43.05,96.3
+D111,Industrial IoT,Navigation,0.72,0.87,0.87,0.82,0.84,0.57,0.49,0.5,0.52,0.51,0.818,Medium,0.521,Medium,0.648,Standard PQC,10.36,5.04,44.38,96.16
+D112,Medical Sensor,Smart Factory,0.83,0.85,0.88,0.95,0.91,0.86,0.66,0.6,0.42,0.61,0.88,High,0.652,Medium,0.614,Standard PQC,10.79,5.3,46.74,96.2
+D113,Smart Watch,Healthcare,0.94,0.95,0.92,0.96,0.94,0.99,0.55,0.49,0.57,0.56,0.942,High,0.653,Medium,0.644,Standard PQC,10.7,5.31,46.75,96.63
+D114,Medical Sensor,Video Streaming,0.68,0.72,0.76,0.7,0.7,0.41,0.44,0.32,0.23,0.22,0.711,Medium,0.333,Low,0.689,Standard PQC,9.77,4.67,40.99,95.98
+D115,Smart Watch,Video Streaming,0.83,0.71,0.78,0.77,0.68,0.38,0.22,0.31,0.33,0.28,0.762,Medium,0.306,Low,0.728,Lightweight PQC,6.16,2.46,24.59,94.87
+D116,Medical Sensor,Banking,0.96,0.94,0.98,1.0,0.89,0.97,0.68,0.35,0.53,0.84,0.958,High,0.696,Medium,0.631,Standard PQC,10.85,5.39,47.53,96.62
+D117,Vehicle,Navigation,0.74,0.9,0.73,0.76,0.88,0.58,0.48,0.48,0.43,0.57,0.795,Medium,0.516,Medium,0.64,Standard PQC,10.37,5.03,44.29,96.02
+D118,Smart Watch,Smart Factory,0.89,0.78,0.83,0.91,0.93,0.88,0.63,0.36,0.49,0.63,0.866,High,0.617,Medium,0.624,Standard PQC,10.67,5.23,46.11,96.21
+D119,Drone,Surveillance,0.8,0.85,0.83,0.86,0.85,0.85,0.59,0.6,0.51,0.74,0.836,Medium,0.675,Medium,0.58,Standard PQC,10.95,5.35,47.15,95.83
+D120,Vehicle,Surveillance,0.88,0.86,0.84,0.83,0.82,0.7,0.63,0.61,0.42,0.62,0.849,Medium,0.61,Medium,0.619,Standard PQC,10.67,5.22,45.98,96.11
+D121,Drone,Navigation,0.89,0.84,0.8,0.72,0.76,0.49,0.46,0.43,0.51,0.42,0.808,Medium,0.461,Medium,0.674,Standard PQC,10.13,4.92,43.3,96.27
+D122,Vehicle,Banking,0.97,0.94,0.9,0.97,0.92,0.94,0.57,0.41,0.53,0.62,0.942,High,0.634,Medium,0.654,Standard PQC,10.62,5.27,46.41,96.69
+D123,Medical Sensor,Video Streaming,0.68,0.68,0.66,0.83,0.74,0.41,0.39,0.29,0.32,0.43,0.715,Medium,0.372,Low,0.672,Standard PQC,9.92,4.74,41.7,95.89
+D124,Industrial IoT,Healthcare,0.9,0.82,0.97,0.96,0.94,0.97,0.51,0.33,0.46,0.68,0.916,High,0.616,Medium,0.65,Standard PQC,10.59,5.23,46.09,96.56
+D125,Vehicle,Smart Factory,0.81,0.89,0.87,0.89,0.93,0.82,0.63,0.42,0.4,0.54,0.872,High,0.583,Medium,0.645,Standard PQC,10.52,5.17,45.49,96.36
+D126,Vehicle,Smart Factory,0.83,0.86,0.88,0.86,0.97,0.81,0.65,0.48,0.41,0.67,0.873,High,0.624,Medium,0.624,Standard PQC,10.69,5.25,46.23,96.24
+D127,Medical Sensor,Healthcare,0.91,0.86,0.95,0.94,0.91,0.89,0.61,0.33,0.55,0.7,0.914,High,0.633,Medium,0.641,Standard PQC,10.66,5.27,46.39,96.5
+D128,Smartphone,Banking,0.93,0.85,0.93,0.99,0.95,1.0,0.67,0.4,0.48,0.78,0.929,High,0.692,Medium,0.618,Standard PQC,10.87,5.38,47.46,96.43
+D129,Smartphone,Surveillance,0.8,0.71,0.78,0.76,0.94,0.78,0.75,0.51,0.48,0.69,0.791,Medium,0.657,Medium,0.567,Standard PQC,10.94,5.31,46.83,95.57
+D130,Industrial IoT,Banking,0.93,0.92,0.96,0.97,0.89,0.94,0.77,0.54,0.67,0.7,0.936,High,0.738,High,0.599,Hybrid PQC + QKD + MFA,15.82,7.84,64.76,98.2
+D131,Vehicle,Banking,0.96,0.86,0.95,0.96,0.89,0.94,0.66,0.6,0.5,0.67,0.928,High,0.696,Medium,0.616,Standard PQC,10.89,5.39,47.53,96.41
+D132,Smartphone,Healthcare,0.91,0.84,0.91,0.97,0.92,0.92,0.56,0.48,0.63,0.67,0.91,High,0.667,Medium,0.621,Standard PQC,10.8,5.33,47.01,96.37
+D133,Industrial IoT,Surveillance,0.86,0.86,0.76,0.88,0.86,0.78,0.67,0.4,0.41,0.71,0.844,Medium,0.612,Medium,0.616,Standard PQC,10.68,5.22,46.02,96.07
+D134,Vehicle,Video Streaming,0.61,0.66,0.81,0.69,0.73,0.34,0.35,0.34,0.39,0.29,0.694,Low,0.339,Low,0.678,Standard PQC,9.81,4.68,41.1,95.84
+D135,Drone,Healthcare,0.89,0.86,0.89,0.93,1.0,0.85,0.5,0.43,0.63,0.57,0.909,High,0.607,Medium,0.651,Standard PQC,10.56,5.21,45.93,96.54
+D136,Medical Sensor,Navigation,0.79,0.9,0.76,0.88,0.83,0.48,0.56,0.41,0.52,0.51,0.83,Medium,0.494,Medium,0.668,Standard PQC,10.23,4.99,43.89,96.33
+D137,Medical Sensor,Healthcare,0.97,0.95,0.94,0.97,0.95,0.89,0.52,0.34,0.58,0.69,0.957,High,0.62,Medium,0.668,Standard PQC,10.54,5.24,46.16,96.84
+D138,Industrial IoT,Banking,0.94,0.82,0.88,0.96,0.96,0.9,0.69,0.44,0.65,0.74,0.911,High,0.696,Medium,0.608,Standard PQC,10.92,5.39,47.53,96.29
+D139,Smartphone,Smart Factory,0.81,0.82,0.91,0.88,0.9,0.78,0.59,0.38,0.48,0.47,0.86,High,0.555,Medium,0.652,Standard PQC,10.43,5.11,44.99,96.35
+D140,Medical Sensor,Surveillance,0.84,0.73,0.89,0.86,0.89,0.84,0.49,0.5,0.66,0.71,0.84,Medium,0.649,Medium,0.595,Standard PQC,10.84,5.3,46.68,95.93
+D141,Smart Watch,Smart Factory,0.85,0.78,0.94,0.84,0.97,0.8,0.52,0.37,0.45,0.69,0.87,High,0.584,Medium,0.643,Standard PQC,10.53,5.17,45.51,96.34
+D142,Smart Watch,Navigation,0.83,0.82,0.72,0.83,0.85,0.6,0.39,0.46,0.53,0.48,0.809,Medium,0.496,Medium,0.657,Standard PQC,10.27,4.99,43.93,96.17
+D143,Smartphone,Smart Factory,0.92,0.75,0.81,0.9,0.92,0.83,0.64,0.45,0.56,0.57,0.86,High,0.624,Medium,0.618,Standard PQC,10.71,5.25,46.23,96.15
+D144,Drone,Video Streaming,0.67,0.84,0.75,0.8,0.79,0.27,0.22,0.21,0.29,0.32,0.764,Medium,0.261,Low,0.752,Lightweight PQC,6.02,2.39,23.91,95.07
+D145,Industrial IoT,Banking,0.95,0.85,0.94,0.99,0.97,1.0,0.58,0.44,0.59,0.68,0.939,High,0.678,Medium,0.63,Standard PQC,10.8,5.36,47.2,96.54
+D146,Smartphone,Surveillance,0.8,0.75,0.77,0.81,0.86,0.8,0.52,0.61,0.45,0.58,0.795,Medium,0.61,Medium,0.592,Standard PQC,10.75,5.22,45.98,95.73
+D147,Medical Sensor,Smart Factory,0.85,0.88,0.87,0.88,0.91,0.76,0.46,0.59,0.53,0.69,0.875,High,0.618,Medium,0.629,Standard PQC,10.66,5.24,46.12,96.27
+D148,Drone,Banking,0.93,0.81,0.91,0.99,0.95,0.95,0.68,0.56,0.56,0.82,0.917,High,0.734,High,0.592,Hybrid PQC + QKD + MFA,15.84,7.83,64.68,98.12
+D149,Industrial IoT,Video Streaming,0.79,0.72,0.73,0.74,0.69,0.34,0.22,0.3,0.35,0.27,0.739,Medium,0.296,Low,0.722,Lightweight PQC,6.15,2.44,24.44,94.73
+D150,Medical Sensor,Smart Factory,0.89,0.77,0.81,0.86,0.98,0.81,0.54,0.39,0.55,0.55,0.858,High,0.581,Medium,0.639,Standard PQC,10.54,5.16,45.46,96.26
+D151,Smartphone,Healthcare,0.88,0.91,0.95,0.95,0.91,0.98,0.48,0.53,0.48,0.63,0.919,High,0.645,Medium,0.637,Standard PQC,10.7,5.29,46.61,96.5
+D152,Medical Sensor,Smart Factory,0.93,0.85,0.88,0.88,0.91,0.81,0.57,0.35,0.48,0.48,0.891,High,0.554,Medium,0.668,Standard PQC,10.38,5.11,44.97,96.57
+D153,Drone,Surveillance,0.8,0.88,0.9,0.88,0.89,0.72,0.65,0.64,0.57,0.56,0.866,High,0.636,Medium,0.615,Standard PQC,10.75,5.27,46.45,96.15
+D154,Drone,Healthcare,0.92,0.88,0.94,0.98,0.94,0.97,0.51,0.44,0.58,0.59,0.931,High,0.638,Medium,0.647,Standard PQC,10.66,5.28,46.48,96.6
+D155,Industrial IoT,Surveillance,0.82,0.78,0.78,0.85,0.89,0.77,0.7,0.57,0.61,0.63,0.82,Medium,0.664,Medium,0.578,Standard PQC,10.93,5.33,46.95,95.75
+D156,Industrial IoT,Smart Factory,0.95,0.83,0.86,0.95,0.91,0.81,0.59,0.52,0.62,0.62,0.902,High,0.642,Medium,0.63,Standard PQC,10.71,5.28,46.56,96.39
+D157,Industrial IoT,Video Streaming,0.75,0.69,0.7,0.74,0.69,0.44,0.27,0.26,0.24,0.38,0.717,Medium,0.328,Low,0.694,Standard PQC,9.74,4.66,40.9,96.04
+D158,Vehicle,Navigation,0.77,0.89,0.86,0.75,0.77,0.62,0.44,0.55,0.5,0.64,0.808,Medium,0.556,Medium,0.626,Standard PQC,10.51,5.11,45.01,95.99
+D159,Industrial IoT,Banking,0.9,0.94,0.86,1.0,0.95,0.97,0.6,0.56,0.52,0.74,0.928,High,0.7,High,0.614,Hybrid PQC + QKD + MFA,15.64,7.75,64.0,98.24
+D160,Smart Watch,Navigation,0.72,0.85,0.75,0.71,0.9,0.51,0.41,0.33,0.38,0.52,0.777,Medium,0.436,Low,0.671,Standard PQC,10.08,4.87,42.85,96.13
+D161,Smart Watch,Video Streaming,0.6,0.76,0.84,0.7,0.84,0.42,0.32,0.24,0.39,0.28,0.736,Medium,0.331,Low,0.702,Standard PQC,9.72,4.66,40.96,96.16
+D162,Smartphone,Video Streaming,0.83,0.67,0.76,0.73,0.79,0.43,0.43,0.24,0.38,0.24,0.758,Medium,0.346,Low,0.706,Standard PQC,9.75,4.69,41.23,96.27
+D163,Vehicle,Healthcare,0.95,0.83,0.95,0.99,0.93,0.86,0.52,0.45,0.63,0.62,0.931,High,0.628,Medium,0.652,Standard PQC,10.62,5.26,46.3,96.63
+D164,Medical Sensor,Surveillance,0.84,0.8,0.91,0.92,0.87,0.7,0.48,0.4,0.54,0.56,0.866,High,0.544,Medium,0.661,Standard PQC,10.38,5.09,44.79,96.43
+D165,Smartphone,Banking,0.96,0.92,0.92,0.99,0.9,0.99,0.77,0.56,0.58,0.62,0.941,High,0.724,High,0.608,Hybrid PQC + QKD + MFA,15.74,7.81,64.48,98.26
+D166,Smartphone,Video Streaming,0.65,0.68,0.71,0.66,0.7,0.26,0.39,0.39,0.26,0.38,0.678,Low,0.336,Low,0.671,Standard PQC,9.83,4.67,41.05,95.74
+D167,Industrial IoT,Healthcare,0.94,0.9,0.86,0.91,0.93,0.91,0.58,0.52,0.58,0.61,0.909,High,0.656,Medium,0.626,Standard PQC,10.76,5.31,46.81,96.39
+D168,Medical Sensor,Healthcare,0.96,0.84,0.93,0.92,0.91,0.87,0.64,0.45,0.5,0.66,0.915,High,0.643,Medium,0.636,Standard PQC,10.7,5.29,46.57,96.48
+D169,Drone,Surveillance,0.89,0.87,0.88,0.89,0.89,0.85,0.61,0.51,0.51,0.73,0.884,High,0.659,Medium,0.612,Standard PQC,10.81,5.32,46.86,96.21
+D170,Smartphone,Healthcare,0.95,0.94,0.88,0.95,0.92,0.98,0.56,0.47,0.58,0.65,0.93,High,0.668,Medium,0.631,Standard PQC,10.78,5.34,47.02,96.51
+D171,Vehicle,Smart Factory,0.92,0.83,0.88,0.87,0.86,0.79,0.65,0.53,0.5,0.65,0.875,High,0.638,Medium,0.618,Standard PQC,10.74,5.28,46.48,96.21
+D172,Smart Watch,Video Streaming,0.74,0.66,0.72,0.62,0.85,0.43,0.22,0.39,0.21,0.3,0.712,Medium,0.321,Low,0.696,Standard PQC,9.72,4.64,40.78,96.02
+D173,Medical Sensor,Banking,0.98,0.9,0.9,1.0,0.92,0.99,0.78,0.44,0.62,0.77,0.943,High,0.738,High,0.602,Hybrid PQC + QKD + MFA,15.8,7.84,64.76,98.24
+D174,Smart Watch,Smart Factory,0.9,0.81,0.83,0.89,0.92,0.85,0.51,0.35,0.41,0.52,0.869,High,0.55,Medium,0.66,Standard PQC,10.4,5.1,44.9,96.43
+D175,Medical Sensor,Video Streaming,0.74,0.76,0.81,0.66,0.72,0.27,0.43,0.35,0.22,0.4,0.739,Medium,0.337,Low,0.701,Standard PQC,9.74,4.67,41.07,96.16
+D176,Drone,Surveillance,0.88,0.88,0.75,0.79,0.82,0.66,0.63,0.56,0.41,0.69,0.827,Medium,0.602,Medium,0.612,Standard PQC,10.67,5.2,45.84,95.98
+D177,Vehicle,Surveillance,0.79,0.74,0.9,0.76,0.88,0.72,0.69,0.57,0.5,0.65,0.81,Medium,0.637,Medium,0.586,Standard PQC,10.83,5.27,46.47,95.76
+D178,Industrial IoT,Video Streaming,0.66,0.83,0.85,0.73,0.73,0.27,0.34,0.32,0.35,0.24,0.757,Medium,0.3,Low,0.728,Lightweight PQC,6.14,2.45,24.5,94.86
+D179,Vehicle,Video Streaming,0.74,0.66,0.72,0.76,0.73,0.33,0.37,0.28,0.26,0.25,0.722,Medium,0.302,Low,0.71,Standard PQC,9.62,4.6,40.44,96.15
+D180,Vehicle,Smart Factory,0.84,0.79,0.93,0.82,0.91,0.71,0.55,0.45,0.53,0.55,0.854,High,0.567,Medium,0.644,Standard PQC,10.49,5.13,45.21,96.28
+D181,Smart Watch,Navigation,0.77,0.72,0.79,0.77,0.84,0.66,0.36,0.39,0.45,0.41,0.775,Medium,0.464,Medium,0.656,Standard PQC,10.19,4.93,43.35,96.03
+D182,Smart Watch,Healthcare,0.95,0.89,0.94,0.92,0.92,0.99,0.53,0.53,0.45,0.59,0.926,High,0.645,Medium,0.641,Standard PQC,10.69,5.29,46.61,96.55
+D183,Smartphone,Video Streaming,0.79,0.8,0.83,0.77,0.79,0.3,0.26,0.26,0.26,0.32,0.796,Medium,0.282,Low,0.757,Lightweight PQC,6.05,2.42,24.23,95.24
+D184,Industrial IoT,Video Streaming,0.68,0.72,0.83,0.72,0.81,0.38,0.39,0.26,0.24,0.28,0.746,Medium,0.317,Low,0.714,Standard PQC,9.65,4.63,40.71,96.27
+D185,Drone,Healthcare,0.96,0.91,0.85,0.96,0.96,0.96,0.52,0.35,0.46,0.66,0.928,High,0.615,Medium,0.657,Standard PQC,10.57,5.23,46.07,96.65
+D186,Vehicle,Banking,0.94,0.94,0.89,0.99,0.93,0.97,0.73,0.47,0.63,0.69,0.938,High,0.715,High,0.611,Hybrid PQC + QKD + MFA,15.7,7.79,64.3,98.26
+D187,Medical Sensor,Banking,0.94,0.83,0.97,1.0,0.98,0.95,0.76,0.37,0.65,0.61,0.942,High,0.683,Medium,0.63,Standard PQC,10.82,5.37,47.29,96.54
+D188,Vehicle,Healthcare,0.89,0.89,0.86,0.92,0.92,0.92,0.47,0.46,0.63,0.73,0.895,High,0.657,Medium,0.619,Standard PQC,10.79,5.31,46.83,96.29
+D189,Vehicle,Video Streaming,0.6,0.76,0.73,0.6,0.79,0.33,0.27,0.3,0.34,0.31,0.687,Low,0.31,Low,0.688,Standard PQC,9.71,4.62,40.58,95.88
+D190,Smartphone,Banking,0.97,0.88,0.88,0.98,0.91,0.94,0.75,0.37,0.69,0.71,0.927,High,0.704,High,0.612,Hybrid PQC + QKD + MFA,15.67,7.76,64.08,98.23
+D191,Medical Sensor,Banking,0.92,0.9,0.96,0.98,0.97,0.98,0.57,0.44,0.59,0.61,0.944,High,0.658,Medium,0.643,Standard PQC,10.72,5.32,46.84,96.63
+D192,Medical Sensor,Healthcare,0.9,0.87,0.91,0.98,0.96,0.98,0.47,0.43,0.41,0.59,0.921,High,0.604,Medium,0.659,Standard PQC,10.53,5.21,45.87,96.64
+D193,Drone,Video Streaming,0.72,0.66,0.66,0.83,0.83,0.34,0.21,0.39,0.26,0.44,0.734,Medium,0.332,Low,0.701,Standard PQC,9.73,4.66,40.98,96.14
+D194,Smart Watch,Smart Factory,0.91,0.87,0.86,0.81,0.87,0.75,0.66,0.45,0.62,0.53,0.866,High,0.608,Medium,0.629,Standard PQC,10.63,5.22,45.94,96.24
+D195,Smart Watch,Video Streaming,0.8,0.79,0.67,0.79,0.72,0.22,0.26,0.22,0.32,0.35,0.758,Medium,0.269,Low,0.744,Lightweight PQC,6.05,2.4,24.04,94.99
+D196,Vehicle,Smart Factory,0.95,0.81,0.9,0.93,0.91,0.75,0.59,0.44,0.45,0.6,0.902,High,0.581,Medium,0.661,Standard PQC,10.47,5.16,45.46,96.57
+D197,Smartphone,Surveillance,0.88,0.76,0.79,0.76,0.84,0.74,0.69,0.4,0.52,0.59,0.808,Medium,0.599,Medium,0.604,Standard PQC,10.68,5.2,45.78,95.86
+D198,Smartphone,Healthcare,0.96,0.87,0.95,0.91,0.91,0.91,0.59,0.43,0.43,0.57,0.923,High,0.61,Medium,0.657,Standard PQC,10.56,5.22,45.98,96.63
+D199,Smartphone,Smart Factory,0.89,0.88,0.93,0.8,0.9,0.86,0.63,0.49,0.65,0.51,0.88,High,0.638,Medium,0.621,Standard PQC,10.73,5.28,46.48,96.25
+D200,Smart Watch,Smart Factory,0.9,0.78,0.84,0.84,0.87,0.73,0.52,0.42,0.6,0.54,0.848,Medium,0.568,Medium,0.64,Standard PQC,10.5,5.14,45.22,96.23
+D201,Medical Sensor,Banking,0.95,0.89,0.88,0.96,0.91,0.99,0.63,0.51,0.65,0.68,0.92,High,0.709,High,0.606,Hybrid PQC + QKD + MFA,15.71,7.77,64.18,98.18
+D202,Vehicle,Navigation,0.86,0.87,0.89,0.73,0.8,0.69,0.4,0.38,0.54,0.64,0.833,Medium,0.538,Medium,0.648,Standard PQC,10.4,5.08,44.68,96.22
+D203,Medical Sensor,Navigation,0.84,0.8,0.82,0.75,0.81,0.65,0.45,0.33,0.44,0.55,0.806,Medium,0.495,Medium,0.656,Standard PQC,10.27,4.99,43.91,96.16
+D204,Smart Watch,Smart Factory,0.9,0.84,0.94,0.87,0.94,0.79,0.52,0.52,0.6,0.65,0.896,High,0.626,Medium,0.635,Standard PQC,10.66,5.25,46.27,96.39
+D205,Medical Sensor,Surveillance,0.83,0.83,0.79,0.88,0.91,0.85,0.47,0.65,0.54,0.6,0.844,Medium,0.638,Medium,0.603,Standard PQC,10.79,5.28,46.48,95.99
+D206,Medical Sensor,Smart Factory,0.86,0.76,0.95,0.91,0.96,0.82,0.68,0.38,0.46,0.62,0.883,High,0.61,Medium,0.637,Standard PQC,10.62,5.22,45.98,96.35
+D207,Medical Sensor,Banking,0.95,0.88,0.93,0.98,0.98,0.93,0.75,0.38,0.47,0.66,0.943,High,0.661,Medium,0.641,Standard PQC,10.73,5.32,46.9,96.62
+D208,Drone,Video Streaming,0.74,0.79,0.69,0.69,0.74,0.37,0.37,0.23,0.4,0.32,0.73,Medium,0.336,Low,0.697,Standard PQC,9.75,4.67,41.05,96.1
+D209,Vehicle,Navigation,0.88,0.72,0.87,0.85,0.81,0.54,0.55,0.43,0.39,0.42,0.83,Medium,0.474,Medium,0.678,Standard PQC,10.15,4.95,43.53,96.39
+D210,Medical Sensor,Video Streaming,0.71,0.66,0.66,0.78,0.65,0.29,0.23,0.36,0.39,0.39,0.695,Low,0.327,Low,0.684,Standard PQC,9.77,4.65,40.89,95.88
+D211,Smart Watch,Smart Factory,0.88,0.81,0.86,0.87,0.95,0.83,0.5,0.51,0.5,0.63,0.87,High,0.61,Medium,0.63,Standard PQC,10.63,5.22,45.98,96.26
+D212,Vehicle,Banking,0.95,0.86,0.94,0.96,0.96,0.98,0.57,0.38,0.67,0.65,0.933,High,0.666,Medium,0.634,Standard PQC,10.76,5.33,46.99,96.53
+D213,Smart Watch,Navigation,0.79,0.75,0.87,0.81,0.86,0.6,0.5,0.45,0.39,0.61,0.813,Medium,0.52,Medium,0.646,Standard PQC,10.36,5.04,44.36,96.13
+D214,Smart Watch,Smart Factory,0.92,0.87,0.84,0.9,0.86,0.73,0.48,0.43,0.45,0.62,0.881,High,0.556,Medium,0.662,Standard PQC,10.4,5.11,45.01,96.5
+D215,Vehicle,Smart Factory,0.86,0.77,0.86,0.83,0.93,0.84,0.61,0.6,0.54,0.57,0.846,Medium,0.647,Medium,0.599,Standard PQC,10.82,5.29,46.65,95.98
+D216,Smart Watch,Banking,0.93,0.87,0.86,0.97,0.88,0.91,0.75,0.59,0.58,0.72,0.904,High,0.726,High,0.589,Hybrid PQC + QKD + MFA,15.82,7.81,64.52,98.07
+D217,Vehicle,Video Streaming,0.7,0.82,0.75,0.62,0.66,0.39,0.27,0.25,0.31,0.24,0.712,Medium,0.296,Low,0.708,Standard PQC,9.62,4.59,40.33,96.1
+D218,Drone,Surveillance,0.88,0.85,0.84,0.77,0.82,0.84,0.7,0.46,0.65,0.51,0.835,Medium,0.642,Medium,0.596,Standard PQC,10.82,5.28,46.56,95.92
+D219,Vehicle,Video Streaming,0.74,0.85,0.67,0.81,0.8,0.27,0.45,0.29,0.27,0.4,0.771,Medium,0.336,Low,0.718,Standard PQC,9.69,4.67,41.05,96.39
+D220,Smartphone,Surveillance,0.88,0.75,0.89,0.87,0.85,0.83,0.64,0.4,0.44,0.55,0.85,High,0.592,Medium,0.629,Standard PQC,10.59,5.18,45.66,96.17
+D221,Smartphone,Banking,0.95,0.88,0.93,0.96,0.98,0.93,0.69,0.59,0.58,0.83,0.939,High,0.742,High,0.598,Hybrid PQC + QKD + MFA,15.83,7.86,64.84,98.21
+D222,Smart Watch,Healthcare,0.97,0.92,0.97,1.0,0.99,0.87,0.67,0.36,0.58,0.72,0.969,High,0.655,Medium,0.657,Standard PQC,10.67,5.31,46.79,96.82
+D223,Vehicle,Video Streaming,0.72,0.77,0.7,0.7,0.74,0.36,0.42,0.22,0.3,0.27,0.725,Medium,0.317,Low,0.704,Standard PQC,9.68,4.63,40.71,96.12
+D224,Vehicle,Navigation,0.89,0.77,0.7,0.85,0.87,0.63,0.46,0.47,0.39,0.42,0.817,Medium,0.486,Medium,0.666,Standard PQC,10.22,4.97,43.75,96.26
+D225,Vehicle,Smart Factory,0.83,0.82,0.83,0.84,0.96,0.77,0.59,0.49,0.52,0.54,0.85,High,0.594,Medium,0.628,Standard PQC,10.6,5.19,45.69,96.17
+D226,Smartphone,Video Streaming,0.61,0.78,0.82,0.6,0.84,0.24,0.31,0.4,0.29,0.45,0.718,Medium,0.336,Low,0.691,Standard PQC,9.77,4.67,41.05,96.02
+D227,Medical Sensor,Banking,0.92,0.93,0.96,0.95,0.92,0.91,0.72,0.51,0.46,0.76,0.936,High,0.694,Medium,0.621,Standard PQC,10.87,5.39,47.49,96.47
+D228,Medical Sensor,Video Streaming,0.79,0.74,0.67,0.62,0.69,0.22,0.35,0.3,0.29,0.2,0.707,Medium,0.268,Low,0.72,Lightweight PQC,6.1,2.4,24.02,94.58
+D229,Smartphone,Navigation,0.9,0.78,0.73,0.71,0.82,0.63,0.38,0.38,0.52,0.43,0.792,Medium,0.474,Medium,0.659,Standard PQC,10.21,4.95,43.53,96.12
+D230,Medical Sensor,Banking,0.98,0.82,0.92,0.95,0.95,0.94,0.73,0.51,0.49,0.7,0.926,High,0.696,Medium,0.615,Standard PQC,10.89,5.39,47.53,96.39
+D231,Vehicle,Video Streaming,0.81,0.67,0.67,0.79,0.77,0.3,0.44,0.26,0.23,0.27,0.744,Medium,0.304,Low,0.72,Lightweight PQC,6.17,2.46,24.56,94.74
+D232,Smart Watch,Healthcare,0.93,0.89,0.93,0.98,0.97,0.98,0.61,0.38,0.53,0.65,0.938,High,0.652,Medium,0.643,Standard PQC,10.7,5.3,46.74,96.61
+D233,Vehicle,Video Streaming,0.67,0.66,0.83,0.84,0.75,0.23,0.32,0.32,0.31,0.44,0.746,Medium,0.32,Low,0.713,Standard PQC,9.66,4.64,40.76,96.26
+D234,Industrial IoT,Navigation,0.73,0.87,0.81,0.77,0.87,0.64,0.59,0.49,0.3,0.42,0.803,Medium,0.505,Medium,0.649,Standard PQC,10.32,5.01,44.09,96.11
+D235,Smart Watch,Navigation,0.71,0.71,0.86,0.8,0.86,0.58,0.45,0.48,0.32,0.53,0.781,Medium,0.485,Medium,0.648,Standard PQC,10.27,4.97,43.73,96.01
+D236,Smart Watch,Smart Factory,0.84,0.8,0.88,0.83,0.96,0.81,0.55,0.51,0.61,0.62,0.856,High,0.63,Medium,0.613,Standard PQC,10.74,5.26,46.34,96.1
+D237,Industrial IoT,Healthcare,0.94,0.91,0.96,0.91,0.91,0.92,0.56,0.45,0.48,0.7,0.928,High,0.644,Medium,0.642,Standard PQC,10.68,5.29,46.59,96.56
+D238,Smart Watch,Video Streaming,0.63,0.79,0.79,0.64,0.84,0.33,0.4,0.34,0.23,0.23,0.728,Medium,0.311,Low,0.708,Standard PQC,9.65,4.62,40.6,96.16
+D239,Medical Sensor,Navigation,0.88,0.85,0.71,0.86,0.8,0.47,0.53,0.44,0.32,0.51,0.824,Medium,0.462,Medium,0.681,Standard PQC,10.11,4.92,43.32,96.38
+D240,Smartphone,Navigation,0.8,0.81,0.77,0.75,0.77,0.59,0.53,0.36,0.43,0.41,0.782,Medium,0.472,Medium,0.655,Standard PQC,10.21,4.94,43.5,96.06
+D241,Smart Watch,Healthcare,0.88,0.85,0.97,0.92,1.0,0.86,0.65,0.48,0.56,0.59,0.918,High,0.643,Medium,0.638,Standard PQC,10.69,5.29,46.57,96.5
+D242,Vehicle,Banking,0.97,0.85,0.96,0.98,0.89,0.97,0.56,0.41,0.58,0.61,0.934,High,0.646,Medium,0.644,Standard PQC,10.68,5.29,46.63,96.6
+D243,Smartphone,Surveillance,0.9,0.87,0.88,0.81,0.81,0.76,0.56,0.44,0.64,0.68,0.858,High,0.622,Medium,0.618,Standard PQC,10.7,5.24,46.2,96.14
+D244,Vehicle,Banking,0.93,0.95,0.98,0.99,0.95,0.95,0.75,0.39,0.68,0.61,0.959,High,0.69,Medium,0.635,Standard PQC,10.82,5.38,47.42,96.64
+D245,Industrial IoT,Smart Factory,0.9,0.87,0.8,0.85,0.95,0.78,0.63,0.43,0.45,0.7,0.872,High,0.614,Medium,0.629,Standard PQC,10.65,5.23,46.05,96.26
+D246,Vehicle,Surveillance,0.91,0.89,0.77,0.81,0.81,0.71,0.7,0.47,0.67,0.61,0.843,Medium,0.634,Medium,0.604,Standard PQC,10.77,5.27,46.41,96.0
+D247,Smartphone,Video Streaming,0.75,0.75,0.78,0.7,0.77,0.22,0.37,0.23,0.26,0.41,0.749,Medium,0.296,Low,0.726,Lightweight PQC,6.14,2.44,24.44,94.81
+D248,Medical Sensor,Surveillance,0.89,0.77,0.83,0.8,0.94,0.68,0.68,0.38,0.43,0.61,0.844,Medium,0.568,Medium,0.638,Standard PQC,10.51,5.14,45.22,96.2
+D249,Vehicle,Navigation,0.72,0.77,0.85,0.79,0.83,0.66,0.37,0.5,0.38,0.58,0.786,Medium,0.512,Medium,0.637,Standard PQC,10.37,5.02,44.22,95.97
+D250,Smartphone,Smart Factory,0.83,0.9,0.82,0.91,0.98,0.78,0.46,0.42,0.61,0.49,0.881,High,0.56,Medium,0.66,Standard PQC,10.42,5.12,45.08,96.49
+D251,Vehicle,Surveillance,0.84,0.81,0.77,0.77,0.92,0.68,0.47,0.58,0.47,0.55,0.818,Medium,0.56,Medium,0.629,Standard PQC,10.51,5.12,45.08,96.05
+D252,Industrial IoT,Surveillance,0.87,0.89,0.76,0.87,0.94,0.67,0.75,0.41,0.59,0.7,0.863,High,0.628,Medium,0.617,Standard PQC,10.72,5.26,46.3,96.16
+D253,Industrial IoT,Healthcare,0.89,0.94,0.86,0.99,0.94,0.96,0.57,0.4,0.51,0.62,0.922,High,0.634,Medium,0.644,Standard PQC,10.65,5.27,46.41,96.55
+D254,Industrial IoT,Banking,0.92,0.93,0.85,0.98,0.9,0.93,0.65,0.49,0.47,0.67,0.917,High,0.665,Medium,0.626,Standard PQC,10.78,5.33,46.97,96.42
+D255,Vehicle,Banking,0.92,0.93,0.92,0.98,0.96,0.98,0.8,0.55,0.54,0.74,0.94,High,0.744,High,0.598,Hybrid PQC + QKD + MFA,15.84,7.86,64.88,98.21
+D256,Industrial IoT,Surveillance,0.91,0.8,0.82,0.79,0.85,0.7,0.72,0.58,0.42,0.75,0.837,Medium,0.648,Medium,0.594,Standard PQC,10.84,5.3,46.66,95.91
+D257,Industrial IoT,Smart Factory,0.92,0.92,0.95,0.82,0.94,0.75,0.65,0.58,0.41,0.7,0.909,High,0.635,Medium,0.637,Standard PQC,10.68,5.27,46.43,96.46
+D258,Drone,Banking,0.97,0.92,0.9,0.99,0.96,0.92,0.7,0.55,0.62,0.83,0.948,High,0.739,High,0.604,Hybrid PQC + QKD + MFA,15.8,7.85,64.78,98.26
+D259,Medical Sensor,Healthcare,0.94,0.94,0.92,0.96,0.92,1.0,0.67,0.42,0.48,0.65,0.937,High,0.67,Medium,0.634,Standard PQC,10.77,5.34,47.06,96.55
+D260,Smartphone,Healthcare,0.9,0.83,0.92,0.9,0.99,0.88,0.48,0.48,0.63,0.72,0.904,High,0.651,Medium,0.626,Standard PQC,10.75,5.3,46.72,96.38
+D261,Smartphone,Navigation,0.7,0.82,0.88,0.85,0.89,0.67,0.59,0.39,0.54,0.5,0.818,Medium,0.544,Medium,0.637,Standard PQC,10.45,5.09,44.79,96.09
+D262,Industrial IoT,Healthcare,0.91,0.82,0.87,0.99,0.98,0.99,0.61,0.34,0.64,0.69,0.911,High,0.672,Medium,0.619,Standard PQC,10.82,5.34,47.1,96.36
+D263,Industrial IoT,Smart Factory,0.83,0.85,0.83,0.85,0.94,0.73,0.63,0.59,0.64,0.55,0.854,High,0.632,Medium,0.611,Standard PQC,10.75,5.26,46.38,96.08
+D264,Smartphone,Smart Factory,0.83,0.8,0.92,0.9,0.93,0.72,0.57,0.43,0.42,0.54,0.871,High,0.551,Medium,0.66,Standard PQC,10.4,5.1,44.92,96.44
+D265,Smart Watch,Navigation,0.83,0.89,0.86,0.83,0.87,0.53,0.35,0.35,0.47,0.49,0.854,High,0.441,Low,0.706,Standard PQC,9.98,4.88,42.94,96.66
+D266,Medical Sensor,Healthcare,0.88,0.86,0.95,1.0,0.99,0.92,0.54,0.44,0.43,0.65,0.93,High,0.62,Medium,0.655,Standard PQC,10.59,5.24,46.16,96.65
+D267,Medical Sensor,Smart Factory,0.91,0.79,0.87,0.93,0.85,0.7,0.52,0.38,0.49,0.67,0.873,High,0.562,Medium,0.656,Standard PQC,10.44,5.12,45.12,96.42
+D268,Medical Sensor,Banking,0.91,0.94,0.98,0.97,0.98,0.99,0.73,0.46,0.61,0.75,0.952,High,0.727,High,0.612,Hybrid PQC + QKD + MFA,15.73,7.82,64.54,98.31
+D269,Smart Watch,Surveillance,0.76,0.77,0.92,0.83,0.88,0.88,0.61,0.55,0.49,0.52,0.826,Medium,0.63,Medium,0.598,Standard PQC,10.78,5.26,46.34,95.89
+D270,Drone,Surveillance,0.84,0.8,0.76,0.75,0.81,0.86,0.64,0.49,0.43,0.55,0.794,Medium,0.615,Medium,0.59,Standard PQC,10.77,5.23,46.07,95.71
+D271,Industrial IoT,Video Streaming,0.84,0.74,0.67,0.8,0.74,0.42,0.27,0.33,0.28,0.29,0.763,Medium,0.325,Low,0.719,Standard PQC,9.66,4.65,40.85,96.37
+D272,Industrial IoT,Surveillance,0.78,0.71,0.82,0.8,0.93,0.79,0.5,0.56,0.43,0.67,0.8,Medium,0.608,Medium,0.596,Standard PQC,10.73,5.22,45.94,95.78
+D273,Vehicle,Smart Factory,0.95,0.85,0.88,0.93,0.96,0.78,0.58,0.57,0.52,0.67,0.914,High,0.637,Medium,0.639,Standard PQC,10.68,5.27,46.47,96.49
+D274,Industrial IoT,Surveillance,0.76,0.88,0.87,0.85,0.94,0.85,0.65,0.54,0.44,0.69,0.851,High,0.654,Medium,0.598,Standard PQC,10.84,5.31,46.77,95.99
+D275,Smart Watch,Banking,0.98,0.92,0.87,0.97,0.98,0.94,0.8,0.51,0.66,0.66,0.944,High,0.728,High,0.608,Hybrid PQC + QKD + MFA,15.75,7.82,64.56,98.26
+D276,Smartphone,Video Streaming,0.62,0.76,0.76,0.81,0.75,0.43,0.2,0.34,0.32,0.4,0.734,Medium,0.344,Low,0.695,Standard PQC,9.77,4.69,41.19,96.11
+D277,Vehicle,Healthcare,0.89,0.88,0.93,1.0,0.91,0.87,0.64,0.5,0.62,0.73,0.921,High,0.684,Medium,0.618,Standard PQC,10.85,5.37,47.31,96.39
+D278,Industrial IoT,Surveillance,0.82,0.8,0.85,0.76,0.84,0.69,0.63,0.56,0.41,0.72,0.813,Medium,0.616,Medium,0.598,Standard PQC,10.74,5.23,46.09,95.84
+D279,Medical Sensor,Navigation,0.75,0.85,0.88,0.88,0.75,0.65,0.43,0.37,0.42,0.57,0.822,Medium,0.5,Medium,0.661,Standard PQC,10.27,5.0,44.0,96.25
+D280,Smart Watch,Healthcare,0.89,0.95,0.91,0.98,0.93,0.91,0.61,0.35,0.45,0.71,0.93,High,0.629,Medium,0.651,Standard PQC,10.62,5.26,46.32,96.62
+D281,Vehicle,Video Streaming,0.79,0.82,0.81,0.73,0.68,0.28,0.33,0.23,0.37,0.42,0.772,Medium,0.322,Low,0.725,Lightweight PQC,6.19,2.48,24.83,94.89
+D282,Smart Watch,Healthcare,0.9,0.92,0.96,0.92,0.95,0.99,0.63,0.37,0.61,0.65,0.928,High,0.669,Medium,0.63,Standard PQC,10.78,5.34,47.04,96.49
+D283,Smartphone,Video Streaming,0.77,0.7,0.75,0.71,0.84,0.32,0.34,0.27,0.37,0.26,0.75,Medium,0.31,Low,0.72,Lightweight PQC,6.18,2.46,24.65,94.76
+D284,Smartphone,Video Streaming,0.67,0.73,0.68,0.74,0.84,0.41,0.36,0.34,0.25,0.3,0.724,Medium,0.34,Low,0.692,Standard PQC,9.77,4.68,41.12,96.05
+D285,Medical Sensor,Healthcare,0.88,0.94,0.93,0.96,0.9,0.89,0.65,0.38,0.64,0.68,0.921,High,0.661,Medium,0.63,Standard PQC,10.76,5.32,46.9,96.46
+D286,Vehicle,Surveillance,0.89,0.79,0.79,0.81,0.88,0.81,0.63,0.35,0.7,0.74,0.833,Medium,0.652,Medium,0.59,Standard PQC,10.86,5.3,46.74,95.88
+D287,Drone,Navigation,0.83,0.82,0.76,0.72,0.76,0.7,0.51,0.52,0.37,0.58,0.782,Medium,0.552,Medium,0.615,Standard PQC,10.54,5.1,44.94,95.82
+D288,Industrial IoT,Video Streaming,0.65,0.75,0.7,0.61,0.82,0.4,0.3,0.26,0.23,0.21,0.698,Low,0.289,Low,0.704,Standard PQC,9.61,4.58,40.2,96.02
+D289,Industrial IoT,Surveillance,0.79,0.78,0.82,0.76,0.91,0.79,0.51,0.57,0.47,0.63,0.806,Medium,0.61,Medium,0.598,Standard PQC,10.73,5.22,45.98,95.81
+D290,Medical Sensor,Surveillance,0.81,0.76,0.78,0.88,0.88,0.72,0.59,0.57,0.62,0.64,0.819,Medium,0.633,Medium,0.593,Standard PQC,10.8,5.27,46.39,95.83
+D291,Medical Sensor,Banking,0.97,0.9,0.88,0.96,0.97,0.94,0.77,0.44,0.6,0.72,0.936,High,0.711,High,0.612,Hybrid PQC + QKD + MFA,15.68,7.78,64.22,98.26
+D292,Vehicle,Healthcare,0.88,0.9,0.93,0.96,0.95,0.88,0.48,0.47,0.53,0.63,0.92,High,0.616,Medium,0.652,Standard PQC,10.58,5.23,46.09,96.59
+D293,Smart Watch,Banking,0.98,0.85,0.98,0.99,0.98,0.91,0.77,0.4,0.47,0.68,0.956,High,0.668,Medium,0.644,Standard PQC,10.74,5.34,47.02,96.69
+D294,Industrial IoT,Banking,0.95,0.8,0.89,0.99,0.9,0.98,0.67,0.54,0.47,0.75,0.909,High,0.708,High,0.6,Hybrid PQC + QKD + MFA,15.72,7.77,64.16,98.13
+D295,Vehicle,Video Streaming,0.7,0.84,0.73,0.61,0.69,0.29,0.2,0.26,0.37,0.25,0.714,Medium,0.27,Low,0.722,Lightweight PQC,6.1,2.41,24.05,94.63
+D296,Smartphone,Video Streaming,0.76,0.7,0.79,0.69,0.68,0.3,0.35,0.23,0.36,0.27,0.728,Medium,0.299,Low,0.714,Standard PQC,9.6,4.6,40.38,96.2
+D297,Vehicle,Navigation,0.85,0.82,0.77,0.88,0.92,0.54,0.58,0.39,0.35,0.64,0.844,Medium,0.51,Medium,0.667,Standard PQC,10.27,5.02,44.18,96.38
+D298,Smartphone,Surveillance,0.79,0.85,0.77,0.9,0.89,0.69,0.56,0.55,0.41,0.72,0.835,Medium,0.6,Medium,0.617,Standard PQC,10.65,5.2,45.8,96.05
+D299,Drone,Navigation,0.82,0.82,0.71,0.72,0.89,0.46,0.38,0.41,0.33,0.46,0.788,Medium,0.415,Low,0.686,Standard PQC,9.98,4.83,42.47,96.27
+D300,Smart Watch,Video Streaming,0.65,0.79,0.65,0.71,0.67,0.33,0.36,0.34,0.28,0.42,0.693,Low,0.349,Low,0.672,Standard PQC,9.86,4.7,41.28,95.8
+D301,Medical Sensor,Smart Factory,0.89,0.8,0.92,0.88,0.93,0.86,0.66,0.59,0.49,0.55,0.882,High,0.648,Medium,0.617,Standard PQC,10.77,5.3,46.66,96.23
+D302,Smartphone,Banking,0.94,0.94,0.94,0.97,0.9,0.9,0.57,0.38,0.59,0.72,0.94,High,0.648,Medium,0.646,Standard PQC,10.68,5.3,46.66,96.64
+D303,Drone,Healthcare,0.89,0.91,0.97,0.96,0.95,1.0,0.52,0.31,0.6,0.72,0.933,High,0.65,Medium,0.642,Standard PQC,10.7,5.3,46.7,96.58
+D304,Industrial IoT,Navigation,0.86,0.76,0.85,0.72,0.88,0.46,0.56,0.47,0.34,0.49,0.813,Medium,0.47,Medium,0.672,Standard PQC,10.16,4.94,43.46,96.28
+D305,Drone,Surveillance,0.8,0.85,0.81,0.82,0.82,0.75,0.59,0.6,0.61,0.62,0.819,Medium,0.641,Medium,0.589,Standard PQC,10.84,5.28,46.54,95.81
+D306,Medical Sensor,Surveillance,0.9,0.73,0.77,0.9,0.95,0.86,0.48,0.62,0.54,0.64,0.848,Medium,0.644,Medium,0.602,Standard PQC,10.8,5.29,46.59,96.0
+D307,Smart Watch,Surveillance,0.85,0.86,0.85,0.92,0.93,0.83,0.72,0.49,0.55,0.72,0.878,High,0.676,Medium,0.601,Standard PQC,10.89,5.35,47.17,96.12
+D308,Smartphone,Surveillance,0.76,0.83,0.75,0.92,0.88,0.84,0.67,0.42,0.69,0.72,0.822,Medium,0.676,Medium,0.573,Standard PQC,10.97,5.35,47.17,95.73
+D309,Drone,Smart Factory,0.9,0.86,0.86,0.92,0.91,0.83,0.61,0.39,0.61,0.67,0.89,High,0.633,Medium,0.629,Standard PQC,10.7,5.27,46.39,96.33
+D310,Smartphone,Smart Factory,0.8,0.91,0.88,0.88,0.91,0.73,0.64,0.43,0.48,0.52,0.87,High,0.572,Medium,0.649,Standard PQC,10.48,5.14,45.3,96.37
+D311,Smart Watch,Smart Factory,0.88,0.81,0.92,0.81,0.91,0.81,0.47,0.47,0.48,0.7,0.864,High,0.602,Medium,0.631,Standard PQC,10.61,5.2,45.84,96.24
+D312,Medical Sensor,Video Streaming,0.6,0.73,0.66,0.74,0.82,0.4,0.44,0.33,0.38,0.34,0.699,Low,0.379,Low,0.66,Standard PQC,9.97,4.76,41.82,95.76
+D313,Medical Sensor,Video Streaming,0.71,0.72,0.82,0.8,0.82,0.28,0.39,0.32,0.34,0.29,0.769,Medium,0.321,Low,0.724,Lightweight PQC,6.19,2.48,24.82,94.87
+D314,Smartphone,Surveillance,0.77,0.83,0.75,0.82,0.9,0.85,0.61,0.46,0.43,0.72,0.808,Medium,0.635,Medium,0.586,Standard PQC,10.83,5.27,46.43,95.75
+D315,Smart Watch,Surveillance,0.89,0.85,0.82,0.8,0.83,0.68,0.71,0.41,0.65,0.55,0.841,Medium,0.602,Medium,0.619,Standard PQC,10.65,5.2,45.84,96.08
+D316,Smartphone,Navigation,0.85,0.71,0.83,0.83,0.77,0.67,0.46,0.45,0.43,0.64,0.802,Medium,0.542,Medium,0.63,Standard PQC,10.46,5.08,44.76,95.99
+D317,Drone,Healthcare,0.95,0.88,0.91,0.96,0.99,0.97,0.68,0.47,0.44,0.71,0.936,High,0.68,Medium,0.628,Standard PQC,10.82,5.36,47.24,96.51
+D318,Vehicle,Healthcare,0.94,0.89,0.89,0.99,0.94,0.94,0.62,0.36,0.5,0.62,0.93,High,0.63,Medium,0.65,Standard PQC,10.62,5.26,46.34,96.62
+D319,Vehicle,Navigation,0.86,0.73,0.82,0.88,0.84,0.66,0.49,0.38,0.48,0.54,0.827,Medium,0.519,Medium,0.654,Standard PQC,10.34,5.04,44.34,96.23
+D320,Smart Watch,Banking,0.92,0.91,0.94,1.0,0.89,0.97,0.79,0.39,0.59,0.76,0.934,High,0.719,High,0.608,Hybrid PQC + QKD + MFA,15.73,7.8,64.38,98.23
+D321,Smartphone,Video Streaming,0.79,0.76,0.77,0.84,0.79,0.37,0.42,0.31,0.38,0.31,0.79,Medium,0.358,Low,0.716,Standard PQC,9.75,4.72,41.44,96.46
+D322,Drone,Healthcare,0.89,0.86,0.86,0.91,0.93,0.97,0.7,0.47,0.44,0.56,0.888,High,0.654,Medium,0.617,Standard PQC,10.78,5.31,46.77,96.25
+D323,Smart Watch,Navigation,0.85,0.71,0.86,0.72,0.9,0.63,0.57,0.49,0.44,0.46,0.806,Medium,0.528,Medium,0.639,Standard PQC,10.4,5.06,44.5,96.06
+D324,Industrial IoT,Video Streaming,0.77,0.66,0.73,0.7,0.81,0.37,0.44,0.21,0.35,0.25,0.732,Medium,0.325,Low,0.704,Standard PQC,9.7,4.65,40.85,96.15
+D325,Smart Watch,Surveillance,0.9,0.84,0.86,0.9,0.88,0.8,0.68,0.64,0.49,0.54,0.877,High,0.646,Medium,0.615,Standard PQC,10.77,5.29,46.63,96.2
+D326,Smartphone,Video Streaming,0.65,0.68,0.75,0.69,0.74,0.34,0.23,0.32,0.25,0.28,0.698,Low,0.289,Low,0.704,Standard PQC,9.61,4.58,40.2,96.02
+D327,Smart Watch,Video Streaming,0.61,0.84,0.77,0.79,0.78,0.41,0.28,0.36,0.31,0.22,0.75,Medium,0.321,Low,0.714,Standard PQC,9.66,4.64,40.78,96.29
+D328,Industrial IoT,Video Streaming,0.73,0.84,0.75,0.8,0.68,0.34,0.3,0.27,0.38,0.37,0.763,Medium,0.33,Low,0.716,Standard PQC,9.68,4.66,40.94,96.35
+D329,Industrial IoT,Navigation,0.76,0.89,0.82,0.79,0.85,0.64,0.51,0.33,0.39,0.46,0.818,Medium,0.479,Medium,0.67,Standard PQC,10.19,4.96,43.62,96.29
+D330,Drone,Video Streaming,0.83,0.7,0.66,0.82,0.73,0.4,0.23,0.25,0.34,0.21,0.753,Medium,0.289,Low,0.732,Lightweight PQC,6.11,2.43,24.34,94.87
+D331,Industrial IoT,Smart Factory,0.88,0.84,0.87,0.85,0.93,0.76,0.47,0.37,0.64,0.64,0.872,High,0.582,Medium,0.645,Standard PQC,10.52,5.16,45.48,96.36
+D332,Smartphone,Smart Factory,0.89,0.79,0.89,0.83,0.94,0.87,0.5,0.56,0.62,0.64,0.866,High,0.65,Medium,0.608,Standard PQC,10.8,5.3,46.7,96.11
+D333,Medical Sensor,Surveillance,0.89,0.71,0.87,0.75,0.91,0.66,0.47,0.4,0.48,0.52,0.825,Medium,0.515,Medium,0.655,Standard PQC,10.32,5.03,44.27,96.23
+D334,Industrial IoT,Banking,0.93,0.87,0.9,0.97,0.92,0.91,0.55,0.53,0.47,0.79,0.918,High,0.672,Medium,0.623,Standard PQC,10.81,5.34,47.1,96.41
+D335,Medical Sensor,Healthcare,0.96,0.85,0.92,0.93,0.97,0.94,0.52,0.53,0.5,0.71,0.926,High,0.662,Medium,0.632,Standard PQC,10.76,5.32,46.92,96.5
+D336,Vehicle,Healthcare,0.89,0.83,0.95,0.98,0.98,0.89,0.61,0.37,0.62,0.74,0.922,High,0.66,Medium,0.631,Standard PQC,10.76,5.32,46.88,96.47
+D337,Medical Sensor,Video Streaming,0.69,0.84,0.76,0.74,0.67,0.2,0.35,0.31,0.39,0.28,0.741,Medium,0.296,Low,0.722,Lightweight PQC,6.15,2.44,24.44,94.74
+D338,Medical Sensor,Video Streaming,0.83,0.72,0.73,0.76,0.75,0.24,0.26,0.37,0.24,0.25,0.762,Medium,0.272,Low,0.745,Lightweight PQC,6.05,2.41,24.08,95.01
+D339,Smartphone,Smart Factory,0.93,0.91,0.95,0.87,0.92,0.76,0.47,0.37,0.58,0.57,0.917,High,0.559,Medium,0.679,Standard PQC,10.36,5.12,45.06,96.74
+D340,Industrial IoT,Navigation,0.73,0.83,0.72,0.82,0.9,0.53,0.46,0.45,0.38,0.55,0.792,Medium,0.482,Medium,0.655,Standard PQC,10.24,4.96,43.68,96.1
+D341,Drone,Smart Factory,0.85,0.8,0.86,0.8,0.88,0.74,0.63,0.46,0.61,0.48,0.837,Medium,0.59,Medium,0.624,Standard PQC,10.6,5.18,45.62,96.09
+D342,Industrial IoT,Video Streaming,0.82,0.74,0.72,0.68,0.76,0.24,0.35,0.37,0.37,0.24,0.747,Medium,0.308,Low,0.72,Lightweight PQC,6.18,2.46,24.62,94.74
+D343,Smart Watch,Smart Factory,0.84,0.9,0.81,0.81,0.85,0.8,0.46,0.5,0.5,0.6,0.842,Medium,0.587,Medium,0.628,Standard PQC,10.58,5.17,45.57,96.13
+D344,Drone,Healthcare,0.9,0.93,0.92,0.97,0.91,0.91,0.67,0.45,0.61,0.58,0.926,High,0.659,Medium,0.634,Standard PQC,10.75,5.32,46.86,96.5
+D345,Drone,Smart Factory,0.81,0.81,0.8,0.84,0.98,0.9,0.62,0.54,0.44,0.49,0.84,Medium,0.621,Medium,0.609,Standard PQC,10.72,5.24,46.18,96.02
+D346,Drone,Smart Factory,0.9,0.91,0.91,0.88,0.9,0.74,0.57,0.37,0.49,0.46,0.9,High,0.538,Medium,0.681,Standard PQC,10.3,5.08,44.68,96.69
+D347,Drone,Banking,0.97,0.85,0.91,0.97,0.88,1.0,0.63,0.53,0.58,0.81,0.92,High,0.731,High,0.594,Hybrid PQC + QKD + MFA,15.81,7.83,64.62,98.14
+D348,Industrial IoT,Video Streaming,0.74,0.76,0.73,0.69,0.77,0.42,0.22,0.25,0.39,0.26,0.736,Medium,0.31,Low,0.713,Standard PQC,9.64,4.62,40.58,96.22
+D349,Industrial IoT,Surveillance,0.89,0.77,0.88,0.93,0.8,0.87,0.58,0.42,0.55,0.57,0.859,High,0.614,Medium,0.622,Standard PQC,10.67,5.23,46.05,96.17
+D350,Smart Watch,Banking,0.91,0.89,0.96,0.98,0.92,0.93,0.58,0.52,0.57,0.75,0.932,High,0.688,Medium,0.622,Standard PQC,10.85,5.38,47.38,96.46
+D351,Vehicle,Video Streaming,0.61,0.66,0.76,0.64,0.78,0.21,0.34,0.21,0.25,0.25,0.682,Low,0.25,Low,0.716,Standard PQC,9.48,4.5,39.5,96.02
+D352,Drone,Surveillance,0.91,0.83,0.9,0.9,0.92,0.89,0.51,0.53,0.54,0.62,0.892,High,0.636,Medium,0.628,Standard PQC,10.71,5.27,46.45,96.34
+D353,Vehicle,Banking,0.95,0.92,0.96,0.96,0.95,0.93,0.73,0.44,0.56,0.75,0.948,High,0.7,High,0.624,Hybrid PQC + QKD + MFA,15.6,7.75,64.0,98.34
+D354,Vehicle,Banking,0.93,0.82,0.88,0.99,0.93,0.94,0.59,0.37,0.57,0.75,0.91,High,0.662,Medium,0.624,Standard PQC,10.78,5.32,46.92,96.38
+D355,Drone,Healthcare,0.93,0.82,0.91,0.91,0.96,0.97,0.67,0.49,0.56,0.65,0.905,High,0.688,Medium,0.608,Standard PQC,10.89,5.38,47.38,96.27
+D356,Smartphone,Navigation,0.84,0.79,0.89,0.8,0.88,0.54,0.55,0.53,0.51,0.54,0.838,Medium,0.536,Medium,0.651,Standard PQC,10.39,5.07,44.65,96.26
+D357,Smart Watch,Surveillance,0.79,0.85,0.9,0.77,0.89,0.79,0.53,0.35,0.62,0.5,0.835,Medium,0.566,Medium,0.635,Standard PQC,10.51,5.13,45.19,96.15
+D358,Smartphone,Smart Factory,0.88,0.81,0.83,0.93,0.9,0.72,0.56,0.5,0.47,0.58,0.869,High,0.578,Medium,0.646,Standard PQC,10.51,5.16,45.4,96.35
+D359,Industrial IoT,Smart Factory,0.89,0.92,0.86,0.83,0.92,0.81,0.49,0.49,0.52,0.7,0.883,High,0.616,Medium,0.634,Standard PQC,10.64,5.23,46.09,96.33
+D360,Industrial IoT,Smart Factory,0.92,0.82,0.82,0.94,0.87,0.75,0.65,0.59,0.43,0.58,0.876,High,0.616,Medium,0.63,Standard PQC,10.65,5.23,46.09,96.28
+D361,Drone,Navigation,0.82,0.84,0.71,0.78,0.86,0.65,0.56,0.42,0.45,0.42,0.8,Medium,0.51,Medium,0.645,Standard PQC,10.34,5.02,44.18,96.07
+D362,Smart Watch,Navigation,0.77,0.82,0.84,0.89,0.82,0.61,0.42,0.54,0.31,0.59,0.826,Medium,0.509,Medium,0.658,Standard PQC,10.3,5.02,44.16,96.25
+D363,Medical Sensor,Banking,0.94,0.8,0.96,1.0,0.93,0.92,0.75,0.48,0.62,0.75,0.926,High,0.719,High,0.604,Hybrid PQC + QKD + MFA,15.74,7.8,64.38,98.19
+D364,Smartphone,Video Streaming,0.69,0.78,0.85,0.62,0.71,0.3,0.37,0.28,0.24,0.2,0.729,Medium,0.281,Low,0.724,Lightweight PQC,6.11,2.42,24.21,94.71
+D365,Smartphone,Video Streaming,0.83,0.76,0.8,0.74,0.77,0.29,0.4,0.25,0.39,0.31,0.783,Medium,0.323,Low,0.73,Lightweight PQC,6.19,2.48,24.84,94.97
+D366,Drone,Surveillance,0.75,0.74,0.84,0.86,0.88,0.73,0.49,0.5,0.48,0.63,0.808,Medium,0.578,Medium,0.615,Standard PQC,10.6,5.16,45.4,95.92
+D367,Industrial IoT,Smart Factory,0.9,0.91,0.88,0.92,0.95,0.89,0.56,0.47,0.55,0.46,0.91,High,0.603,Medium,0.654,Standard PQC,10.55,5.21,45.85,96.56
+D368,Industrial IoT,Healthcare,0.89,0.9,0.98,0.97,0.92,0.9,0.69,0.43,0.4,0.72,0.93,High,0.653,Medium,0.639,Standard PQC,10.72,5.31,46.75,96.55
+D369,Industrial IoT,Banking,0.91,0.9,0.96,0.95,0.97,0.95,0.64,0.57,0.52,0.84,0.935,High,0.726,High,0.604,Hybrid PQC + QKD + MFA,15.76,7.81,64.52,98.22
+D370,Smart Watch,Video Streaming,0.72,0.69,0.8,0.82,0.69,0.25,0.26,0.32,0.23,0.23,0.746,Medium,0.259,Low,0.744,Lightweight PQC,6.03,2.39,23.89,94.93
+D371,Medical Sensor,Healthcare,0.97,0.87,0.85,0.99,1.0,0.98,0.54,0.38,0.62,0.73,0.934,High,0.668,Medium,0.633,Standard PQC,10.77,5.34,47.02,96.53
+D372,Industrial IoT,Smart Factory,0.87,0.92,0.94,0.84,0.88,0.82,0.46,0.55,0.52,0.59,0.89,High,0.603,Medium,0.644,Standard PQC,10.58,5.21,45.85,96.42
+D373,Industrial IoT,Smart Factory,0.86,0.87,0.83,0.96,0.94,0.79,0.62,0.35,0.45,0.6,0.888,High,0.579,Medium,0.655,Standard PQC,10.48,5.16,45.42,96.48
+D374,Industrial IoT,Navigation,0.82,0.75,0.81,0.75,0.83,0.6,0.44,0.42,0.35,0.58,0.792,Medium,0.49,Medium,0.651,Standard PQC,10.27,4.98,43.82,96.07
+D375,Industrial IoT,Navigation,0.87,0.76,0.74,0.73,0.85,0.51,0.37,0.37,0.36,0.51,0.791,Medium,0.432,Low,0.68,Standard PQC,10.04,4.86,42.78,96.24
+D376,Smart Watch,Surveillance,0.77,0.89,0.78,0.91,0.83,0.77,0.75,0.6,0.56,0.68,0.833,Medium,0.682,Medium,0.575,Standard PQC,10.98,5.36,47.28,95.78
+D377,Industrial IoT,Surveillance,0.79,0.87,0.76,0.77,0.82,0.7,0.53,0.6,0.43,0.69,0.801,Medium,0.604,Medium,0.598,Standard PQC,10.71,5.21,45.87,95.8
+D378,Industrial IoT,Navigation,0.77,0.81,0.86,0.77,0.82,0.54,0.52,0.45,0.44,0.56,0.804,Medium,0.507,Medium,0.649,Standard PQC,10.32,5.01,44.13,96.11
+D379,Smart Watch,Smart Factory,0.95,0.8,0.85,0.88,0.95,0.79,0.47,0.5,0.52,0.69,0.886,High,0.607,Medium,0.64,Standard PQC,10.6,5.21,45.93,96.38
+D380,Medical Sensor,Banking,0.96,0.85,0.93,0.98,0.96,0.91,0.59,0.41,0.53,0.67,0.936,High,0.641,Medium,0.648,Standard PQC,10.66,5.28,46.54,96.63
+D381,Drone,Navigation,0.83,0.75,0.79,0.87,0.81,0.6,0.59,0.4,0.35,0.41,0.811,Medium,0.483,Medium,0.664,Standard PQC,10.22,4.97,43.69,96.23
+D382,Smart Watch,Video Streaming,0.77,0.84,0.79,0.62,0.68,0.23,0.22,0.38,0.31,0.21,0.744,Medium,0.266,Low,0.739,Lightweight PQC,6.05,2.4,23.99,94.89
+D383,Drone,Surveillance,0.88,0.72,0.79,0.78,0.9,0.87,0.54,0.42,0.49,0.66,0.813,Medium,0.615,Medium,0.599,Standard PQC,10.74,5.23,46.07,95.85
+D384,Drone,Banking,0.97,0.8,0.94,0.99,0.91,0.95,0.79,0.49,0.52,0.71,0.925,High,0.714,High,0.606,Hybrid PQC + QKD + MFA,15.72,7.79,64.28,98.2
+D385,Drone,Video Streaming,0.64,0.77,0.78,0.76,0.76,0.33,0.36,0.26,0.27,0.33,0.736,Medium,0.313,Low,0.712,Standard PQC,9.65,4.63,40.63,96.21
+D386,Vehicle,Healthcare,0.91,0.86,0.87,0.9,0.95,0.96,0.48,0.37,0.53,0.69,0.896,High,0.628,Medium,0.634,Standard PQC,10.67,5.26,46.3,96.39
+D387,Vehicle,Surveillance,0.8,0.85,0.89,0.87,0.92,0.79,0.51,0.61,0.53,0.56,0.86,High,0.613,Medium,0.624,Standard PQC,10.66,5.23,46.03,96.18
+D388,Medical Sensor,Video Streaming,0.76,0.82,0.69,0.62,0.78,0.33,0.4,0.32,0.34,0.27,0.733,Medium,0.332,Low,0.7,Standard PQC,9.73,4.66,40.98,96.14
+D389,Medical Sensor,Video Streaming,0.73,0.7,0.69,0.62,0.68,0.23,0.31,0.29,0.34,0.32,0.686,Low,0.292,Low,0.697,Standard PQC,9.64,4.58,40.26,95.93
+D390,Smartphone,Navigation,0.73,0.89,0.7,0.89,0.8,0.48,0.46,0.3,0.32,0.4,0.799,Medium,0.4,Low,0.7,Standard PQC,9.9,4.8,42.2,96.39
+D391,Industrial IoT,Banking,0.93,0.92,0.91,0.97,0.95,0.9,0.57,0.54,0.49,0.67,0.935,High,0.654,Medium,0.641,Standard PQC,10.71,5.31,46.77,96.58
+D392,Smartphone,Surveillance,0.84,0.74,0.9,0.8,0.86,0.65,0.74,0.56,0.52,0.74,0.827,Medium,0.648,Medium,0.589,Standard PQC,10.85,5.3,46.66,95.84
+D393,Medical Sensor,Banking,0.98,0.83,0.95,0.95,0.95,0.92,0.65,0.59,0.68,0.64,0.933,High,0.708,High,0.612,Hybrid PQC + QKD + MFA,15.67,7.77,64.16,98.25
+D394,Smartphone,Video Streaming,0.79,0.76,0.67,0.72,0.71,0.29,0.21,0.33,0.39,0.26,0.734,Medium,0.291,Low,0.722,Lightweight PQC,6.14,2.44,24.36,94.71
+D395,Industrial IoT,Surveillance,0.75,0.86,0.85,0.83,0.84,0.89,0.62,0.56,0.61,0.54,0.822,Medium,0.658,Medium,0.582,Standard PQC,10.9,5.32,46.84,95.78
+D396,Smart Watch,Healthcare,0.89,0.81,0.93,0.99,1.0,0.94,0.46,0.46,0.58,0.71,0.919,High,0.648,Medium,0.636,Standard PQC,10.71,5.3,46.66,96.49
+D397,Vehicle,Banking,0.92,0.95,0.95,0.99,0.96,0.94,0.6,0.52,0.54,0.63,0.952,High,0.666,Medium,0.643,Standard PQC,10.74,5.33,46.99,96.67
+D398,Vehicle,Healthcare,0.94,0.88,0.92,0.95,0.96,0.93,0.53,0.42,0.62,0.67,0.929,High,0.65,Medium,0.64,Standard PQC,10.71,5.3,46.7,96.55
+D399,Smart Watch,Smart Factory,0.81,0.78,0.84,0.84,0.9,0.7,0.61,0.44,0.45,0.45,0.83,Medium,0.542,Medium,0.644,Standard PQC,10.42,5.08,44.76,96.18
+D400,Drone,Navigation,0.75,0.84,0.83,0.81,0.82,0.58,0.47,0.44,0.45,0.48,0.807,Medium,0.491,Medium,0.658,Standard PQC,10.25,4.98,43.84,96.18
+D401,Industrial IoT,Video Streaming,0.63,0.75,0.66,0.81,0.68,0.42,0.25,0.3,0.22,0.34,0.704,Medium,0.316,Low,0.694,Standard PQC,9.71,4.63,40.69,95.98
+D402,Medical Sensor,Surveillance,0.83,0.82,0.85,0.76,0.83,0.83,0.45,0.63,0.6,0.73,0.818,Medium,0.66,Medium,0.579,Standard PQC,10.91,5.32,46.88,95.75
+D403,Vehicle,Healthcare,0.95,0.81,0.92,0.99,0.94,0.91,0.63,0.51,0.47,0.56,0.923,High,0.638,Medium,0.643,Standard PQC,10.67,5.28,46.48,96.55
+D404,Industrial IoT,Healthcare,0.89,0.83,0.92,0.91,0.92,0.91,0.5,0.46,0.54,0.74,0.893,High,0.649,Medium,0.622,Standard PQC,10.76,5.3,46.68,96.3
+D405,Medical Sensor,Smart Factory,0.88,0.88,0.91,0.89,0.94,0.84,0.56,0.38,0.6,0.59,0.897,High,0.606,Medium,0.646,Standard PQC,10.58,5.21,45.91,96.46
+D406,Industrial IoT,Smart Factory,0.9,0.84,0.89,0.95,0.97,0.81,0.7,0.56,0.5,0.61,0.907,High,0.652,Medium,0.628,Standard PQC,10.75,5.3,46.74,96.39
+D407,Industrial IoT,Video Streaming,0.75,0.76,0.69,0.79,0.84,0.26,0.44,0.29,0.28,0.38,0.762,Medium,0.329,Low,0.716,Standard PQC,9.67,4.66,40.92,96.35
+D408,Drone,Navigation,0.7,0.73,0.88,0.7,0.92,0.5,0.43,0.49,0.54,0.61,0.775,Medium,0.512,Medium,0.632,Standard PQC,10.39,5.02,44.22,95.89
+D409,Drone,Smart Factory,0.88,0.91,0.82,0.81,0.9,0.73,0.54,0.5,0.46,0.65,0.863,High,0.589,Medium,0.637,Standard PQC,10.56,5.18,45.6,96.27
+D410,Drone,Healthcare,0.92,0.94,0.95,0.97,0.98,0.88,0.66,0.47,0.54,0.73,0.949,High,0.673,Medium,0.638,Standard PQC,10.77,5.35,47.11,96.62
+D411,Medical Sensor,Smart Factory,0.85,0.87,0.89,0.81,0.86,0.85,0.54,0.55,0.5,0.67,0.856,High,0.64,Medium,0.608,Standard PQC,10.78,5.28,46.52,96.07
+D412,Medical Sensor,Banking,0.95,0.89,0.85,0.99,0.92,0.93,0.56,0.48,0.49,0.73,0.922,High,0.66,Medium,0.631,Standard PQC,10.76,5.32,46.88,96.47
+D413,Smart Watch,Banking,0.9,0.91,0.9,0.97,0.94,0.95,0.61,0.42,0.55,0.63,0.922,High,0.652,Medium,0.635,Standard PQC,10.72,5.3,46.74,96.5
+D414,Vehicle,Healthcare,0.93,0.81,0.9,0.91,0.95,0.97,0.48,0.33,0.54,0.65,0.899,High,0.616,Medium,0.642,Standard PQC,10.62,5.23,46.09,96.45
+D415,Drone,Video Streaming,0.65,0.77,0.8,0.66,0.66,0.39,0.28,0.38,0.22,0.37,0.708,Medium,0.337,Low,0.686,Standard PQC,9.79,4.67,41.07,95.95
+D416,Industrial IoT,Surveillance,0.81,0.76,0.85,0.75,0.85,0.9,0.63,0.65,0.53,0.54,0.802,Medium,0.668,Medium,0.567,Standard PQC,10.97,5.34,47.02,95.61
+D417,Smart Watch,Healthcare,0.9,0.86,0.95,0.99,0.91,0.86,0.69,0.53,0.62,0.71,0.922,High,0.694,Medium,0.614,Standard PQC,10.89,5.39,47.49,96.37
+D418,Industrial IoT,Healthcare,0.94,0.82,0.91,0.9,0.92,0.93,0.5,0.43,0.46,0.65,0.899,High,0.618,Medium,0.641,Standard PQC,10.62,5.24,46.12,96.44
+D419,Smart Watch,Video Streaming,0.77,0.78,0.73,0.83,0.76,0.26,0.22,0.24,0.34,0.27,0.775,Medium,0.262,Low,0.756,Lightweight PQC,6.01,2.39,23.93,95.15
+D420,Medical Sensor,Surveillance,0.91,0.71,0.86,0.88,0.94,0.74,0.48,0.44,0.67,0.6,0.858,High,0.59,Medium,0.634,Standard PQC,10.57,5.18,45.62,96.24
+D421,Drone,Surveillance,0.92,0.72,0.8,0.92,0.88,0.7,0.6,0.49,0.68,0.51,0.85,High,0.597,Medium,0.626,Standard PQC,10.61,5.19,45.75,96.16
+D422,Drone,Banking,0.92,0.87,0.95,0.95,0.95,0.94,0.63,0.6,0.69,0.67,0.926,High,0.718,High,0.604,Hybrid PQC + QKD + MFA,15.74,7.79,64.36,98.19
+D423,Medical Sensor,Healthcare,0.9,0.86,0.98,1.0,0.99,0.99,0.51,0.39,0.5,0.58,0.941,High,0.618,Medium,0.662,Standard PQC,10.56,5.24,46.12,96.73
+D424,Vehicle,Video Streaming,0.73,0.79,0.82,0.77,0.73,0.34,0.31,0.26,0.32,0.31,0.768,Medium,0.309,Low,0.73,Lightweight PQC,6.16,2.46,24.63,94.91
+D425,Smart Watch,Banking,0.95,0.89,0.94,0.96,0.89,0.97,0.77,0.58,0.56,0.83,0.929,High,0.762,High,0.584,Hybrid PQC + QKD + MFA,15.95,7.91,65.24,98.12
+D426,Medical Sensor,Banking,0.97,0.94,0.89,0.98,0.97,0.91,0.63,0.57,0.63,0.79,0.95,High,0.72,High,0.615,Hybrid PQC + QKD + MFA,15.7,7.8,64.4,98.31
+D427,Vehicle,Surveillance,0.8,0.85,0.89,0.88,0.91,0.69,0.51,0.39,0.41,0.75,0.86,High,0.564,Medium,0.648,Standard PQC,10.47,5.13,45.15,96.33
+D428,Industrial IoT,Smart Factory,0.89,0.85,0.89,0.84,0.85,0.72,0.64,0.38,0.61,0.57,0.866,High,0.59,Medium,0.638,Standard PQC,10.56,5.18,45.62,96.29
+D429,Industrial IoT,Video Streaming,0.65,0.73,0.74,0.64,0.7,0.3,0.44,0.39,0.39,0.26,0.69,Low,0.352,Low,0.669,Standard PQC,9.87,4.7,41.34,95.77
+D430,Smart Watch,Video Streaming,0.79,0.66,0.84,0.85,0.82,0.32,0.28,0.29,0.25,0.3,0.791,Medium,0.292,Low,0.75,Lightweight PQC,6.08,2.44,24.38,95.16
+D431,Drone,Healthcare,0.95,0.86,0.89,0.96,0.97,0.94,0.58,0.52,0.6,0.65,0.925,High,0.675,Medium,0.625,Standard PQC,10.81,5.35,47.15,96.45
+D432,Vehicle,Surveillance,0.89,0.71,0.92,0.85,0.86,0.83,0.62,0.5,0.59,0.51,0.848,Medium,0.622,Medium,0.613,Standard PQC,10.72,5.24,46.2,96.07
+D433,Vehicle,Navigation,0.78,0.76,0.87,0.79,0.82,0.6,0.36,0.43,0.34,0.61,0.802,Medium,0.481,Medium,0.661,Standard PQC,10.22,4.96,43.66,96.17
+D434,Smartphone,Surveillance,0.87,0.72,0.88,0.94,0.9,0.68,0.57,0.49,0.45,0.65,0.86,High,0.58,Medium,0.64,Standard PQC,10.53,5.16,45.44,96.28
+D435,Smart Watch,Video Streaming,0.82,0.67,0.71,0.76,0.79,0.24,0.38,0.22,0.34,0.36,0.752,Medium,0.303,Low,0.724,Lightweight PQC,6.16,2.45,24.55,94.8
+D436,Drone,Healthcare,0.94,0.91,0.98,0.96,0.92,0.93,0.46,0.34,0.48,0.72,0.943,High,0.608,Medium,0.668,Standard PQC,10.52,5.22,45.94,96.78
+D437,Smart Watch,Banking,0.97,0.83,0.94,0.97,0.91,0.98,0.66,0.51,0.48,0.63,0.927,High,0.677,Medium,0.625,Standard PQC,10.82,5.35,47.19,96.46
+D438,Smartphone,Banking,0.95,0.84,0.91,0.99,0.93,0.9,0.77,0.41,0.6,0.72,0.925,High,0.695,Medium,0.615,Standard PQC,10.89,5.39,47.51,96.39
+D439,Vehicle,Surveillance,0.76,0.82,0.79,0.86,0.89,0.79,0.7,0.36,0.44,0.66,0.818,Medium,0.608,Medium,0.605,Standard PQC,10.71,5.22,45.94,95.9
+D440,Smart Watch,Healthcare,0.96,0.9,0.96,0.93,0.99,0.86,0.55,0.34,0.57,0.67,0.947,High,0.612,Medium,0.668,Standard PQC,10.53,5.22,46.02,96.79
+D441,Medical Sensor,Video Streaming,0.75,0.81,0.69,0.71,0.77,0.43,0.22,0.26,0.27,0.29,0.745,Medium,0.302,Low,0.722,Lightweight PQC,6.16,2.45,24.53,94.75
+D442,Vehicle,Healthcare,0.96,0.81,0.91,0.91,0.99,0.9,0.55,0.35,0.45,0.56,0.915,High,0.584,Medium,0.666,Standard PQC,10.46,5.17,45.51,96.65
+D443,Medical Sensor,Smart Factory,0.95,0.84,0.81,0.92,0.93,0.86,0.63,0.46,0.61,0.51,0.891,High,0.626,Medium,0.633,Standard PQC,10.67,5.25,46.27,96.36
+D444,Drone,Smart Factory,0.85,0.77,0.88,0.88,0.93,0.8,0.49,0.5,0.58,0.69,0.858,High,0.623,Medium,0.617,Standard PQC,10.71,5.25,46.21,96.14
+D445,Smartphone,Healthcare,0.88,0.89,0.87,0.98,0.98,1.0,0.55,0.38,0.54,0.68,0.915,High,0.653,Medium,0.631,Standard PQC,10.74,5.31,46.75,96.45
+D446,Medical Sensor,Healthcare,0.9,0.84,0.95,0.93,0.95,0.9,0.45,0.47,0.49,0.69,0.912,High,0.62,Medium,0.646,Standard PQC,10.61,5.24,46.16,96.52
+D447,Smartphone,Smart Factory,0.92,0.78,0.93,0.95,0.91,0.79,0.46,0.38,0.44,0.57,0.899,High,0.546,Medium,0.676,Standard PQC,10.34,5.09,44.83,96.66
+D448,Industrial IoT,Smart Factory,0.87,0.89,0.94,0.81,0.92,0.81,0.62,0.49,0.4,0.59,0.884,High,0.602,Medium,0.641,Standard PQC,10.58,5.2,45.84,96.38
+D449,Industrial IoT,Navigation,0.71,0.73,0.87,0.77,0.81,0.58,0.39,0.45,0.35,0.43,0.773,Medium,0.452,Medium,0.661,Standard PQC,10.15,4.9,43.14,96.06
+D450,Medical Sensor,Navigation,0.87,0.84,0.75,0.72,0.9,0.54,0.56,0.38,0.43,0.44,0.815,Medium,0.476,Medium,0.67,Standard PQC,10.18,4.95,43.57,96.28
+D451,Smartphone,Navigation,0.86,0.88,0.79,0.7,0.83,0.58,0.4,0.53,0.48,0.53,0.814,Medium,0.509,Medium,0.652,Standard PQC,10.31,5.02,44.16,96.17
+D452,Smart Watch,Navigation,0.85,0.72,0.9,0.8,0.92,0.5,0.36,0.4,0.52,0.43,0.834,Medium,0.441,Low,0.696,Standard PQC,10.01,4.88,42.94,96.52
+D453,Smartphone,Navigation,0.84,0.82,0.72,0.79,0.76,0.58,0.51,0.38,0.44,0.48,0.79,Medium,0.485,Medium,0.653,Standard PQC,10.25,4.97,43.73,96.08
+D454,Industrial IoT,Banking,0.92,0.84,0.92,0.99,0.95,0.93,0.59,0.38,0.69,0.74,0.922,High,0.678,Medium,0.622,Standard PQC,10.83,5.36,47.2,96.42
+D455,Smart Watch,Healthcare,0.93,0.88,0.89,0.99,0.98,0.94,0.49,0.38,0.62,0.66,0.932,High,0.634,Medium,0.649,Standard PQC,10.64,5.27,46.41,96.62
+D456,Smart Watch,Healthcare,0.88,0.94,0.86,0.94,0.91,0.91,0.63,0.52,0.56,0.69,0.905,High,0.68,Medium,0.612,Standard PQC,10.86,5.36,47.24,96.29
+D457,Drone,Surveillance,0.81,0.77,0.78,0.9,0.92,0.67,0.73,0.58,0.57,0.52,0.831,Medium,0.619,Medium,0.606,Standard PQC,10.73,5.24,46.14,95.96
+D458,Vehicle,Video Streaming,0.62,0.71,0.78,0.79,0.74,0.44,0.24,0.38,0.25,0.29,0.722,Medium,0.33,Low,0.696,Standard PQC,9.74,4.66,40.94,96.06
+D459,Medical Sensor,Banking,0.97,0.85,0.96,0.97,0.93,0.91,0.58,0.47,0.66,0.67,0.938,High,0.67,Medium,0.634,Standard PQC,10.77,5.34,47.06,96.56
+D460,Drone,Navigation,0.81,0.8,0.78,0.84,0.77,0.59,0.37,0.38,0.42,0.55,0.802,Medium,0.471,Medium,0.666,Standard PQC,10.18,4.94,43.48,96.2
+D461,Drone,Banking,0.92,0.82,0.91,0.95,0.9,0.97,0.66,0.6,0.59,0.69,0.901,High,0.721,High,0.59,Hybrid PQC + QKD + MFA,15.8,7.8,64.42,98.06
+D462,Smart Watch,Video Streaming,0.64,0.78,0.8,0.78,0.82,0.23,0.35,0.27,0.22,0.31,0.755,Medium,0.276,Low,0.74,Lightweight PQC,6.07,2.41,24.14,94.94
+D463,Vehicle,Navigation,0.71,0.72,0.86,0.85,0.81,0.57,0.52,0.32,0.5,0.62,0.785,Medium,0.51,Medium,0.638,Standard PQC,10.36,5.02,44.18,95.97
+D464,Smartphone,Video Streaming,0.79,0.78,0.74,0.67,0.77,0.31,0.25,0.38,0.26,0.4,0.751,Medium,0.322,Low,0.714,Standard PQC,9.66,4.64,40.8,96.29
+D465,Industrial IoT,Video Streaming,0.83,0.84,0.79,0.83,0.85,0.35,0.35,0.3,0.37,0.41,0.827,Medium,0.355,Low,0.736,Lightweight PQC,6.24,2.53,25.32,95.2
+D466,Industrial IoT,Healthcare,0.96,0.95,0.85,0.96,1.0,0.87,0.52,0.31,0.51,0.67,0.942,High,0.594,Medium,0.674,Standard PQC,10.46,5.19,45.69,96.81
+D467,Industrial IoT,Video Streaming,0.78,0.73,0.74,0.65,0.68,0.23,0.34,0.37,0.27,0.3,0.721,Medium,0.3,Low,0.71,Standard PQC,9.62,4.6,40.4,96.15
+D468,Medical Sensor,Navigation,0.73,0.7,0.83,0.73,0.9,0.61,0.59,0.33,0.33,0.6,0.77,Medium,0.506,Medium,0.632,Standard PQC,10.37,5.01,44.11,95.87
+D469,Medical Sensor,Surveillance,0.85,0.79,0.78,0.85,0.88,0.76,0.56,0.41,0.58,0.64,0.829,Medium,0.599,Medium,0.615,Standard PQC,10.65,5.2,45.78,96.01
+D470,Smart Watch,Video Streaming,0.78,0.7,0.84,0.74,0.66,0.21,0.32,0.27,0.32,0.44,0.75,Medium,0.306,Low,0.722,Lightweight PQC,6.17,2.46,24.59,94.78
+D471,Smart Watch,Healthcare,0.95,0.88,0.96,0.98,0.93,0.93,0.58,0.45,0.46,0.68,0.941,High,0.644,Medium,0.648,Standard PQC,10.66,5.29,46.59,96.66
+D472,Medical Sensor,Video Streaming,0.62,0.78,0.81,0.68,0.66,0.29,0.39,0.29,0.3,0.32,0.708,Medium,0.318,Low,0.695,Standard PQC,9.71,4.64,40.72,96.0
+D473,Industrial IoT,Video Streaming,0.71,0.84,0.81,0.67,0.66,0.43,0.39,0.35,0.31,0.22,0.74,Medium,0.346,Low,0.697,Standard PQC,9.77,4.69,41.23,96.14
+D474,Drone,Surveillance,0.78,0.71,0.92,0.91,0.89,0.72,0.47,0.5,0.66,0.57,0.836,Medium,0.587,Medium,0.624,Standard PQC,10.59,5.17,45.57,96.09
+D475,Drone,Banking,0.92,0.93,0.85,0.96,0.9,0.96,0.59,0.46,0.65,0.67,0.913,High,0.682,Medium,0.615,Standard PQC,10.86,5.36,47.28,96.34
+D476,Smart Watch,Video Streaming,0.72,0.81,0.82,0.69,0.67,0.24,0.43,0.23,0.3,0.45,0.744,Medium,0.327,Low,0.708,Standard PQC,9.69,4.65,40.89,96.23
+D477,Smart Watch,Surveillance,0.86,0.85,0.78,0.87,0.93,0.66,0.53,0.6,0.42,0.62,0.854,High,0.578,Medium,0.638,Standard PQC,10.53,5.16,45.4,96.24
+D478,Industrial IoT,Surveillance,0.83,0.89,0.91,0.8,0.9,0.75,0.53,0.51,0.53,0.57,0.862,High,0.589,Medium,0.637,Standard PQC,10.56,5.18,45.6,96.27
+D479,Vehicle,Surveillance,0.87,0.89,0.87,0.76,0.94,0.81,0.74,0.48,0.68,0.71,0.862,High,0.69,Medium,0.586,Standard PQC,10.97,5.38,47.42,95.96
+D480,Industrial IoT,Navigation,0.75,0.72,0.83,0.78,0.88,0.64,0.53,0.45,0.35,0.48,0.786,Medium,0.505,Medium,0.641,Standard PQC,10.34,5.01,44.09,95.99
+D481,Smart Watch,Video Streaming,0.68,0.65,0.65,0.62,0.73,0.33,0.37,0.27,0.35,0.26,0.664,Low,0.315,Low,0.675,Standard PQC,9.76,4.63,40.67,95.7
+D482,Smartphone,Healthcare,0.94,0.81,0.93,0.99,0.92,0.94,0.48,0.54,0.42,0.67,0.919,High,0.636,Medium,0.642,Standard PQC,10.67,5.27,46.45,96.52
+D483,Medical Sensor,Surveillance,0.88,0.83,0.89,0.79,0.82,0.7,0.54,0.55,0.42,0.61,0.845,Medium,0.578,Medium,0.634,Standard PQC,10.54,5.16,45.4,96.18
+D484,Vehicle,Navigation,0.84,0.83,0.85,0.75,0.88,0.52,0.37,0.4,0.55,0.46,0.828,Medium,0.459,Medium,0.684,Standard PQC,10.09,4.92,43.26,96.42
+D485,Smart Watch,Navigation,0.79,0.8,0.89,0.82,0.78,0.57,0.39,0.49,0.35,0.56,0.817,Medium,0.483,Medium,0.667,Standard PQC,10.21,4.97,43.69,96.27
+D486,Medical Sensor,Surveillance,0.79,0.71,0.76,0.9,0.92,0.65,0.6,0.55,0.4,0.51,0.81,Medium,0.554,Medium,0.628,Standard PQC,10.5,5.11,44.97,96.01
+D487,Industrial IoT,Surveillance,0.78,0.77,0.82,0.75,0.91,0.84,0.59,0.47,0.62,0.7,0.8,Medium,0.655,Medium,0.572,Standard PQC,10.92,5.31,46.79,95.63
+D488,Drone,Healthcare,0.9,0.86,0.94,0.98,0.91,0.93,0.7,0.38,0.48,0.56,0.918,High,0.632,Medium,0.643,Standard PQC,10.65,5.26,46.38,96.53
+D489,Smartphone,Video Streaming,0.69,0.82,0.72,0.81,0.8,0.27,0.25,0.31,0.39,0.37,0.763,Medium,0.312,Low,0.726,Lightweight PQC,6.17,2.47,24.68,94.86
+D490,Medical Sensor,Navigation,0.78,0.72,0.84,0.8,0.9,0.56,0.4,0.31,0.31,0.65,0.802,Medium,0.458,Medium,0.672,Standard PQC,10.13,4.92,43.24,96.24
+D491,Vehicle,Banking,0.93,0.92,0.93,0.97,0.98,0.98,0.79,0.35,0.53,0.68,0.944,High,0.688,Medium,0.628,Standard PQC,10.84,5.38,47.38,96.54
+D492,Smartphone,Video Streaming,0.7,0.69,0.78,0.73,0.84,0.42,0.33,0.35,0.25,0.22,0.741,Medium,0.322,Low,0.71,Standard PQC,9.68,4.64,40.8,96.22
+D493,Smart Watch,Video Streaming,0.72,0.65,0.83,0.75,0.7,0.36,0.2,0.33,0.38,0.41,0.731,Medium,0.335,Low,0.698,Standard PQC,9.74,4.67,41.03,96.11
+D494,Vehicle,Healthcare,0.94,0.93,0.86,0.98,0.91,0.94,0.6,0.32,0.45,0.62,0.926,High,0.61,Medium,0.658,Standard PQC,10.55,5.22,45.98,96.65
+D495,Medical Sensor,Video Streaming,0.7,0.67,0.79,0.74,0.71,0.44,0.25,0.21,0.23,0.22,0.722,Medium,0.28,Low,0.721,Lightweight PQC,6.12,2.42,24.2,94.66
+D496,Smart Watch,Navigation,0.85,0.73,0.77,0.73,0.79,0.6,0.38,0.5,0.46,0.49,0.777,Medium,0.493,Medium,0.642,Standard PQC,10.31,4.99,43.87,95.96
+D497,Smartphone,Banking,0.97,0.81,0.85,1.0,0.95,0.96,0.62,0.52,0.65,0.72,0.917,High,0.71,High,0.604,Hybrid PQC + QKD + MFA,15.72,7.78,64.2,98.16
+D498,Smart Watch,Banking,0.91,0.84,0.91,0.96,0.9,0.97,0.7,0.53,0.6,0.62,0.905,High,0.702,High,0.602,Hybrid PQC + QKD + MFA,15.7,7.75,64.04,98.12
+D499,Industrial IoT,Navigation,0.78,0.81,0.74,0.9,0.92,0.6,0.57,0.55,0.43,0.52,0.823,Medium,0.542,Medium,0.64,Standard PQC,10.43,5.08,44.76,96.13
+D500,Medical Sensor,Video Streaming,0.65,0.66,0.67,0.64,0.82,0.43,0.32,0.23,0.38,0.21,0.68,Low,0.316,Low,0.682,Standard PQC,9.74,4.63,40.69,95.81
